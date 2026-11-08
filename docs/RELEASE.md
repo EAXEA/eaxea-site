@@ -13,6 +13,7 @@
 Use Node 24 LTS. Run `npm ci`, `npm run lint`, `npm test`, `npm run build`, `npm run typecheck` and `npm audit --omit=dev`.
 Start production: `npm run start -- --hostname 127.0.0.1 --port 3210`.
 In a second PowerShell terminal run `$env:TEST_BASE_URL='http://127.0.0.1:3210'; npm test`.
+After the build, run `npm run test:e2e`. It starts its own production server and checks layout in Chromium: the header stays centred through the scroll transition at 375/768/1280/1920px, no route scrolls sideways, no console errors or broken images, and the mobile menu opens, locks scroll and closes on Escape.
 
 Check mobile menu opening, Escape, focus return, keyboard wrapping, desktop resizing while open, contact validation, radio keyboard controls, copy success/fallback, all case links, offscreen video pause and reduced-motion preferences.
 The automated route suite checks 13 content routes, canonical and OG URLs, security headers, unknown-route 404s, sitemap and the social image.

@@ -58,10 +58,13 @@ export default function Nav() {
           hidden && !open ? "-translate-y-full focus-within:translate-y-0" : "translate-y-0"
         )}
       >
+        {/* The pill shrinks by width, never by margin: mx-auto has to hold on
+            every breakpoint, or past the 1400px cap the bar loses its auto
+            margins and snaps to the left edge (auto cannot be animated). */}
         <div
           className={cn(
-            "mx-auto flex max-w-[1400px] items-center justify-between px-5 py-4 transition-all duration-500 md:px-8",
-            scrolled && "glass mt-2 rounded-full md:mx-4"
+            "mx-auto flex w-full max-w-[1400px] items-center justify-between px-5 py-4 transition-all duration-500 ease-out md:px-8",
+            scrolled && "glass mt-2 rounded-full md:w-[calc(100%-2rem)]"
           )}
         >
           <Logo />

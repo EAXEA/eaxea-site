@@ -43,3 +43,7 @@ next-env.d.ts
 # QA artifacts (not part of the product)
 /review.html
 /review-assets/
+
+# Playwright output
+/test-results/
+/playwright-report/

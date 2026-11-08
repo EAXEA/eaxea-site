@@ -31,3 +31,13 @@ jobs:
           # which buries the real reason in the test output.
           curl -fsS http://127.0.0.1:3210/ > /dev/null || { echo "server never became ready"; exit 1; }
           TEST_BASE_URL=http://127.0.0.1:3210 npm test
+      # Layout checks in a real browser: header centring on scroll, sideways
+      # overflow at phone/tablet/laptop/wide widths, console errors, mobile menu.
+      - run: npx playwright install --with-deps chromium
+      - run: npm run test:e2e
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: playwright-traces
+          path: test-results/
+          retention-days: 7

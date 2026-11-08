@@ -22,12 +22,14 @@ export default function ContactPage() {
           <ContactForm />
         </Reveal>
 
-        <aside className="flex flex-col gap-10 md:col-span-5 md:border-l md:border-line md:pl-16">
+        <aside className="flex min-w-0 flex-col gap-10 md:col-span-5 md:border-l md:border-line md:pl-10 lg:pl-16">
           <Reveal>
             <p className="eyebrow mb-4">Direkt</p>
+            {/* At tablet width the column is ~200px; the address has to fit it
+                instead of pushing the whole page sideways. */}
             <a
               href={`mailto:${site.email}`}
-              className="display block text-2xl lowercase text-fg transition-colors hover:text-ember md:text-3xl"
+              className="display block text-2xl lowercase text-fg transition-colors [overflow-wrap:anywhere] hover:text-ember md:text-xl lg:text-3xl"
             >
               {site.email}
             </a>
