@@ -2,17 +2,19 @@
 
 export const capabilities = [
   "Art Direction",
-  "Design Systems",
-  "Motion / GSAP",
-  "WebGL / R3F",
-  "Next.js / TypeScript",
-  "Performans & SEO",
-  "Erişilebilirlik",
-  "Yapay Zeka Destekli Geliştirme",
-  "Video & Kurgu / Premiere",
-  "Belgesel Kurgusu",
   "Video Prodüksiyon",
+  "Next.js / TypeScript",
+  "Çekim Yönetimi",
+  "Design Systems",
+  "Kurgu & Montaj",
+  "Motion / GSAP",
+  "Sosyal Medya Paketi",
+  "WebGL / R3F",
+  "Belgesel Kurgusu",
+  "Performans & SEO",
   "Animasyon / Blender",
+  "Erişilebilirlik",
+  "Yapay Zeka Destekli Üretim",
 ];
 
 export type Credit = {
@@ -26,6 +28,25 @@ export type Credit = {
 
 /** Screen/production history — proof for the Video & Film service. */
 export const productionCredits: Credit[] = [
+  {
+    title: "Çankaya Yıldızlar",
+    tag: "Sosyal medya paketi · Çekim yönetimi ve kurgu",
+    year: "2026",
+    note: "Çocuk etkinlik ve oyun evi için reels serisi, kısa film ve reklam videolarından oluşan paketi uçtan uca ürettik. Çekimi ben yönettim, kamerada ekibe katılan bir operatör vardı. Reklamlar yapay zeka ile kurgulandı.",
+  },
+  {
+    title: "DİKİZ",
+    tag: "Kısa film · Uygulayıcı yapımcı",
+    year: "2026",
+    note: "Baran İsmail Ulaş'ın 19 sahnelik psikolojik dram kısa filminde prodüksiyonu yürüttüm: çekim takvimi, lokasyon keşfi, oyuncu koordinasyonu, izinler ve set güvenliği. İki günlük çekim planlandığı gibi tamamlandı.",
+  },
+  {
+    title: "Ankara Montessori Akademi",
+    tag: "Tanıtım filmi, reels ve shorts · Kurgu ve montaj",
+    year: "2024",
+    note: "Ancyra Production'ın yapımında anaokulunun tanıtım filmi, reels ve shorts işlerinin kurgu ve montajını yaptım. Çekim ekipten başka birine aitti.",
+    href: "https://www.instagram.com/reel/C7LpizTIM2M/",
+  },
   {
     title: "Oyun",
     tag: "Belgesel dizi · HBO Max",

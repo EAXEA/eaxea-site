@@ -2,14 +2,16 @@ import Marquee from "@/components/motion/Marquee";
 
 const items = [
   "Web Design",
+  "Video Prodüksiyon",
   "Full-Stack",
-  "Yapay Zeka Destekli",
+  "Kurgu & Montaj",
   "Next.js",
-  "WebGL",
+  "Reels & Shorts",
+  "Yapay Zeka Destekli",
+  "Çekim Yönetimi",
   "Motion",
+  "Tanıtım Filmi",
   "SEO",
-  "Erişilebilirlik",
-  "Video & Kurgu",
   "Blender",
 ];
 

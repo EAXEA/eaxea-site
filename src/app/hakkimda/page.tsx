@@ -10,7 +10,7 @@ import ProcessSection from "@/components/sections/ProcessSection";
 import { Spark } from "@/components/ui/Logo";
 import { capabilities, principles, productionCredits } from "@/data/studio";
 
-export const metadata: Metadata = pageMetadata("Hakkımda", `Ben ${site.founder}. Web tarafında tasarlayıp kodluyorum, video tarafında kurgu ve animasyon yapıyorum. Nasıl çalıştığım, neler yaptığım ve sürecim.`, "/hakkimda");
+export const metadata: Metadata = pageMetadata("Hakkımda", `Ben ${site.founder}. Web tarafında tasarlayıp kodluyorum, video tarafında çekimi yönetiyor, kurgu ve animasyon yapıyorum. Nasıl çalıştığım, neler yaptığım ve sürecim.`, "/hakkimda");
 
 export default function HakkimdaPage() {
   return (
@@ -26,13 +26,13 @@ export default function HakkimdaPage() {
       <section className="mx-auto grid max-w-[1400px] gap-12 px-5 pb-24 md:grid-cols-12 md:px-8 md:pb-32">
         <Reveal className="md:col-span-7">
           <p className="text-2xl leading-snug text-fg/90 md:text-3xl">
-            Ben {site.founder}. Tasarımla kodun kesiştiği yerde
+            Ben {site.founder}. Tasarım, kod ve kurgunun kesiştiği yerde
             çalışıyorum.{" "}
             <span className="text-muted">
               {site.name} tek kişilik bağımsız bir stüdyo. Web işini ben
-              tasarlıyor, ben kodluyor, ben teslim ediyorum. Çekim ya da
-              prodüksiyon gerektiren işlerde birlikte çalıştığım ekibi
-              kurarım; muhatabın baştan sona ben olurum. Arada ajans, şablon
+              tasarlıyor, ben kodluyor, ben teslim ediyorum. Video işinde
+              kurgu masası bende; çekim gereken işte birlikte çalıştığım
+              ekibi kurar, çekimi yönetirim. Muhatabın baştan sona ben olurum. Arada ajans, şablon
               ya da devir teslim yok.
             </span>
           </p>
@@ -102,7 +102,7 @@ export default function HakkimdaPage() {
             />
           </div>
           <p className="max-w-sm text-muted">
-            {"Web'den önce kurgu masası vardı. Belgeselden HBO Max yapımına, kurumsal filmden teknik animasyona seçili prodüksiyon işleri."}
+            {"Kurgu masası işin yarısı. Sosyal medya paketinden HBO Max yapımına, belgeselden teknik animasyona seçili prodüksiyon işleri."}
           </p>
         </div>
 

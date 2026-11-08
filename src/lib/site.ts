@@ -12,14 +12,14 @@ export const site = {
   role: "Tasarım, kod ve kurgu",
   // The hero H1, one entry per masked line. The share image renders the same
   // three lines, so the headline cannot drift between the page and the card.
-  headline: ["Web siteleri", "tasarlar,", "kodlarım."],
+  headline: ["Web siteleri", "ve filmler", "üretirim."],
   // Hero one-liner. Bold but readable.
   tagline:
-    "İşinizi doğru anlatan siteler ve filmler üretiyorum, baştan sona kendim.",
+    "Siteyi tasarlar, kodunu kendim yazarım. Videoda çekimi yönetir, kurgusunu yaparım. İkisi de işinizi doğru anlatsın diye.",
   // Positioning line used in meta + footer.
-  positioning: "Web tasarımı · Full-stack · Yapay zeka destekli geliştirme · Video ve film",
+  positioning: "Web tasarımı · Video prodüksiyonu · Full-stack · Sosyal medya paketi",
   description:
-    "MAIA'S WORKS, Cihan Şenocak'ın bağımsız tasarım ve geliştirme çalışması. Web tarafında landing page'den kurumsal siteye, katalog platformundan tarayıcı eklentisine kadar projeyi tasarlayıp sıfırdan kodluyorum; yapay zeka destekli geliştirme sürecin standart parçası. Video tarafında belgesel kurgusu, kurumsal film ve Blender ile teknik animasyon geçmişim var. Şablon yok, her iş projeye özel.",
+    "MAIA'S WORKS, Cihan Şenocak'ın bağımsız tasarım ve geliştirme çalışması. Web tarafında landing page'den kurumsal siteye, katalog platformundan tarayıcı eklentisine kadar projeyi tasarlayıp sıfırdan kodluyorum; yapay zeka destekli geliştirme sürecin standart parçası. Video tarafında sosyal medya paketlerini uçtan uca üretiyorum: çekim yönetimi, reels, tanıtım filmi ve yapay zeka destekli reklam kurgusu. Arkasında belgesel, kurumsal film ve HBO Max yapımı bir dizide geçen yıllar var. Şablon yok, her iş projeye özel.",
   // Public URL. maias.works went live 18.09.2026; the two vercel.app production
   // aliases 308 to it (see next.config.ts), so this stays the single canonical.
   url: "https://maias.works",

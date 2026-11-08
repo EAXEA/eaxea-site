@@ -28,8 +28,25 @@ export const services: Service[] = [
     proof: { label: "Canlı örnek: Maiamari Studio", href: "/work/maiamari-studio" },
   },
   {
-    id: "full-stack",
+    id: "video-film",
     index: "02",
+    title: "Video ve Kurgu",
+    tagline: "Çekimden reels'e, belgeselden reklama",
+    description:
+      "Sosyal medya paketlerini uçtan uca üretiyorum: çekim planı, çekim yönetimi, reels, tanıtım filmi ve reklam. Arkasında belgesel ve kurumsal film kurgusunda geçen yıllar var. Reklam kurgusunda yapay zeka destekli bir iş akışı kullanırım, Blender ile animasyon ve teknik overlay eklerim.",
+    deliverables: [
+      "Sosyal medya paketi (reels · kısa film · reklam)",
+      "Çekim planı ve çekim yönetimi",
+      "Yapay zeka destekli reklam kurgusu",
+      "Belgesel & kurumsal video kurgusu",
+      "Animasyon & motion overlay (Blender)",
+    ],
+    accent: "var(--color-ember-3)",
+    proof: { label: "Son iş: Çankaya Yıldızlar", href: "/work/cankaya-yildizlar" },
+  },
+  {
+    id: "full-stack",
+    index: "03",
     title: "Web Geliştirme",
     tagline: "Tasarımdan production'a uçtan uca",
     description:
@@ -46,7 +63,7 @@ export const services: Service[] = [
   },
   {
     id: "hizli-mvp",
-    index: "03",
+    index: "04",
     title: "Hızlı Prototip",
     tagline: "Fikirden çalışan ürüne, günler içinde",
     description:
@@ -59,21 +76,5 @@ export const services: Service[] = [
     ],
     accent: "var(--color-norse-3)",
     proof: { label: "Ürün çalışması: Bass Assistant", href: "/work/bass-assistant" },
-  },
-  {
-    id: "video-film",
-    index: "04",
-    title: "Video ve Kurgu",
-    tagline: "Belgeselden kurumsal filme post-prodüksiyon",
-    description:
-      "Web'den önce kurgu masasındaydım: belgesel, kurumsal video ve tanıtım içerikleri. Adobe Premiere ile kurgu, ses ve renk; Blender ile animasyon ve teknik overlay. Hikayeyi hangi formatta olursa olsun ekrana taşırım.",
-    deliverables: [
-      "Belgesel & kurumsal video kurgusu",
-      "Premiere post-prodüksiyon (kurgu · ses · renk)",
-      "Tanıtım & reklam içerikleri",
-      "Animasyon & motion overlay (Blender)",
-    ],
-    accent: "var(--color-ember-3)",
-    proof: { label: "Ekran geçmişini gör", href: "/hakkimda#ekran-gecmisi" },
   },
 ];

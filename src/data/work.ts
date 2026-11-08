@@ -9,6 +9,8 @@ export type CaseStudy = {
   role: string[];
   stack: string[];
   url?: string;
+  /** button text for url when it is not a website, e.g. an Instagram account */
+  urlLabel?: string;
   /** live status shown as a badge — e.g. "Yayında", "Konsept", "Tasarım aşamasında" */
   status: string;
   /** completion state — "done" = iş bitti/teslim edildi, "ongoing" = iş sürüyor */
@@ -34,7 +36,8 @@ export type CaseStudy = {
   mediaWide?: boolean;
 };
 
-// Ordered proof-first: live products lead, concept/in-progress work trails.
+// Ordered proof-first, web and video alternating: the showcase must not read
+// as a code portfolio with films as an afterthought. Concept work trails.
 export const work: CaseStudy[] = [
   {
     slug: "maiamari-studio",
@@ -76,6 +79,48 @@ export const work: CaseStudy[] = [
     mediaWide: true,
   },
   {
+    // Children appear in the source footage. The showcase clip is cut from
+    // hands-only shots and carries no audio (the reels' music is licensed for
+    // Instagram/Facebook only). Keep both rules if the media is ever redone.
+    slug: "cankaya-yildizlar",
+    title: "Çankaya Yıldızlar",
+    client: "Özel Çankaya Yıldızlar Çocuk Etkinlik ve Oyun Evi",
+    category: "Social Media · Video Package",
+    year: "2026",
+    role: ["Direction", "Editing", "AI Workflow"],
+    stack: ["Canon EOS R6", "iPhone", "Yapay zeka destekli kurgu", "ffmpeg"],
+    url: "https://www.instagram.com/ozelcankayayildizlar/",
+    urlLabel: "Kurumun Instagram hesabı",
+    status: "Instagram'da yayında",
+    phase: "ongoing",
+    summary:
+      "Bir çocuk oyun evi için uçtan uca sosyal medya paketi: çekimden reels'e, kısa filmden reklama.",
+    intro:
+      "Özel Çankaya Yıldızlar, Ankara'da çocuklar için etkinlik grupları ve atölyeler düzenleyen bir oyun evi. Instagram için uçtan uca bir sosyal medya paketi ürettik: çekim, 30 saniyelik reels serisi, bir İngilizce atölyesini hikaye gibi anlatan kısa film ve reklam videoları. Çekimi ben yönettim. Kamerada ekibe katılan bir operatör vardı.",
+    challenge:
+      "Çocuklarla dolu, akan bir günü sahneye dönüştürmeden yakalamak. Görüntüde veli yüzü olmamalıydı. Ekrandaki her gün, saat ve yaş bilgisi de kurumun teyit ettiği metne dayanmalıydı.",
+    approach: [
+      "Çekim planını kurdum ve çekimi yönettim. Dersleri kamera ve telefonla iki açıdan kaydettik",
+      "Yaklaşık 400 klibi tek tek taradım. Veli yüzü görünen planları kurgunun dışında tuttum",
+      "Reklam videolarını yapay zeka ile kurguladım: plan listesi ve kesimler koddan üretiliyor, her yeni sürüm bir öncekiyle kare ve ses bazında karşılaştırılıyor",
+      "Ekran yazılarını Instagram'ın güvenli alanına yerleştirdim. Bilgileri yalnız kurumun onayladığı metinden aldım",
+      "Müziği Meta Ses Koleksiyonu'ndan, Instagram ve Facebook lisansıyla seçtim",
+    ],
+    outcome: [
+      "Altı reels'lik seri teslim edildi, ilk reels kurumun hesabında yayında",
+      "İngilizce atölyesi kısa filmi öğretmenin onayından geçti",
+      "Tanıtım filmi ve reklamlar aynı görüntü arşivinden, yeni çekim yapılmadan üretiliyor",
+    ],
+    metrics: [
+      { label: "Reels", value: "6" },
+      { label: "Taranan klip", value: "~400" },
+      { label: "Kısa film", value: "2:48" },
+    ],
+    accent: "#F5C542",
+    featured: true,
+    media: true,
+  },
+  {
     slug: "iklim-icin-ogret",
     title: "İklim için Öğret",
     client: "İklim için Değişen ve Dönüştüren Öğretmenler",
@@ -107,6 +152,45 @@ export const work: CaseStudy[] = [
     featured: true,
     media: true,
     mediaWide: true,
+  },
+  {
+    // Same rule as cankaya-yildizlar: the card clip uses only classroom and
+    // material shots (no children), and it is silent.
+    slug: "ankara-montessori-akademi",
+    title: "Ankara Montessori Akademi",
+    client: "Ankara Montessori Akademi Anaokulu · Ancyra Production yapımı",
+    category: "Brand Film · Reels · Shorts",
+    year: "2024",
+    role: ["Editing", "Montage"],
+    stack: ["Tanıtım filmi", "Instagram Reels", "YouTube Shorts"],
+    url: "https://www.instagram.com/reel/C7LpizTIM2M/",
+    urlLabel: "Reels'i izle",
+    status: "Instagram'da yayında",
+    phase: "done",
+    summary:
+      "Bir Montessori anaokulu için tanıtım filmi, reels ve shorts kurgusu. Ancyra Production yapımı.",
+    intro:
+      "Ankara Montessori Akademi, Montessori yöntemiyle eğitim veren bir anaokulu. Ancyra Production'ın üstlendiği bu işte tanıtım filmi, Instagram Reels ve YouTube Shorts için kurgu ve montajı ben yaptım. Çekim ekipteki başka bir arkadaşa aitti.",
+    challenge:
+      "Aynı çekim arşivinden üç ayrı format çıkarmak: bir tanıtım filmi ve telefonda hızlı akan dikey kurgular. Her biri okulun gününü, sınıflarını ve materyallerini kendi süresi içinde anlatmalıydı.",
+    approach: [
+      "Çekim arşivini taradım ve okulun bir gününü kapıdan girişten sınıfa, bahçeye ve materyal raflarına uzanan bir akışa dizdim",
+      "Dikey kurgularda kadrajı ve ritmi telefonda izlenecek şekilde kurdum",
+      "Tanıtım filmi, reels ve shorts sürümlerini aynı malzemeden ayrı ayrı kurguladım",
+      "Açılış ve kapanışı okulun logosuyla bağladım",
+    ],
+    outcome: [
+      "Reels okulun Instagram hesabında Mayıs 2024'te yayımlandı",
+      "Shorts sürümleri YouTube'da yayımlandı",
+      "Tek çekimden üç formatlık bir içerik paketi çıktı",
+    ],
+    metrics: [
+      { label: "Teslim formatı", value: "3" },
+      { label: "Yapım", value: "Ancyra" },
+    ],
+    accent: "#5B8DEF",
+    featured: true,
+    media: true,
   },
   {
     slug: "fixgo",
@@ -150,6 +234,44 @@ export const work: CaseStudy[] = [
     mediaWide: true,
   },
   {
+    slug: "ayneninen",
+    title: "aynen.",
+    client: "Kendi içerik markam · @ayneninen",
+    category: "Data Brand · Content Engine",
+    year: "2026",
+    role: ["Design", "Data", "Motion"],
+    stack: ["Node.js render motoru", "Playwright", "ffmpeg", "Fraunces + Plex Mono"],
+    url: "https://www.instagram.com/ayneninen/",
+    urlLabel: "Instagram'da gör",
+    status: "Aktif yayın",
+    phase: "ongoing",
+    summary:
+      "Instagram için Türkçe bir veri gazetesi: her kart ve reel koddan render ediliyor.",
+    intro:
+      "aynen., ekonomiden coğrafyaya kaynak atıflı veri hikayeleri anlatan bir Instagram markası. Görünen her carousel kartı ve reel, elde tasarlanmak yerine spec dosyalarından okunup kendi render motorumuzla dergi kalitesinde üretiliyor.",
+    challenge:
+      "Sosyal medya temposunda sürekli içerik üretirken tasarım kalitesini sabit tutmak; tasarımı bir üretim bandına çevirip tek kaynaktan yeniden üretilebilir kılmak.",
+    approach: [
+      "İçeriği veri olarak modelledim: post ve reel'ler birer spec dosyası, gerisini motor hallediyor",
+      "Playwright ile şablonu kare kare render edip ffmpeg ile 1080×1920 MP4'e çeviren pipeline kurdum",
+      "Fraunces + IBM Plex Mono ve kağıt zeminli bir 'veri gazetesi' tasarım dili tanımladım",
+      "Metin taşma QA'i, sahne önizlemeleri ve kaynak atıflarını pipeline'ın içine gömdüm",
+    ],
+    outcome: [
+      "30 carousel + 13 reel, tamamı koddan: 161 kart hiç tasarım aracı açılmadan üretildi",
+      "Tek komutla tüm arşivi yeniden üretebilen içerik altyapısı",
+      "Hook → reveal → data → surprise kurgusuyla kodlanmış reel formatı",
+    ],
+    metrics: [
+      { label: "Carousel", value: "30" },
+      { label: "Reel", value: "13" },
+      { label: "Render kart", value: "161" },
+    ],
+    accent: "#ACE9FF",
+    featured: true,
+    media: true,
+  },
+  {
     slug: "bass-assistant",
     title: "Bass Assistant",
     client: "Kendi ürünüm · açık kaynak",
@@ -182,44 +304,6 @@ export const work: CaseStudy[] = [
       { label: "Harici bağımlılık", value: "0" },
     ],
     accent: "#FFA387",
-    featured: true,
-    media: true,
-  },
-  {
-    slug: "ayneninen",
-    title: "aynen.",
-    client: "Kendi içerik markam · @ayneninen",
-    category: "Data Brand · Content Engine",
-    year: "2026",
-    role: ["Design", "Data", "Motion"],
-    stack: ["Node.js render motoru", "Playwright", "ffmpeg", "Fraunces + Plex Mono"],
-    url: "https://www.instagram.com/ayneninen/",
-    status: "Aktif yayın",
-    phase: "ongoing",
-    summary:
-      "Instagram için Türkçe bir veri gazetesi: her kart ve reel koddan render ediliyor.",
-    intro:
-      "aynen., ekonomiden coğrafyaya kaynak atıflı veri hikayeleri anlatan bir Instagram markası. Görünen her carousel kartı ve reel, elde tasarlanmak yerine spec dosyalarından okunup kendi render motorumuzla dergi kalitesinde üretiliyor.",
-    challenge:
-      "Sosyal medya temposunda sürekli içerik üretirken tasarım kalitesini sabit tutmak; tasarımı bir üretim bandına çevirip tek kaynaktan yeniden üretilebilir kılmak.",
-    approach: [
-      "İçeriği veri olarak modelledim: post ve reel'ler birer spec dosyası, gerisini motor hallediyor",
-      "Playwright ile şablonu kare kare render edip ffmpeg ile 1080×1920 MP4'e çeviren pipeline kurdum",
-      "Fraunces + IBM Plex Mono ve kağıt zeminli bir 'veri gazetesi' tasarım dili tanımladım",
-      "Metin taşma QA'i, sahne önizlemeleri ve kaynak atıflarını pipeline'ın içine gömdüm",
-    ],
-    outcome: [
-      "30 carousel + 13 reel, tamamı koddan: 161 kart hiç tasarım aracı açılmadan üretildi",
-      "Tek komutla tüm arşivi yeniden üretebilen içerik altyapısı",
-      "Hook → reveal → data → surprise kurgusuyla kodlanmış reel formatı",
-    ],
-    metrics: [
-      { label: "Carousel", value: "30" },
-      { label: "Reel", value: "13" },
-      { label: "Render kart", value: "161" },
-    ],
-    accent: "#ACE9FF",
-    featured: true,
     media: true,
   },
   {
@@ -353,7 +437,6 @@ export const work: CaseStudy[] = [
     ],
     metrics: [],
     accent: "#FD755B",
-    featured: true,
   },
 ];
 

@@ -5,7 +5,7 @@ import { useGSAP } from "@/hooks/useGSAP";
 import { gsap, prefersReducedMotion } from "@/lib/gsap";
 
 const STATEMENT =
-  "Standart ajans işi yapmam. Tasarım, kod ve hareketi tek bir sinematik dilde birleştiririm: hızlı, okunaklı ve hatırda kalan deneyimler.";
+  "Standart ajans işi yapmam. Tasarım, kod ve filmi tek bir sinematik dilde birleştiririm: hızlı, okunaklı ve hatırda kalan işler.";
 
 /**
  * Scroll-scrubbed manifesto: words brighten from faint to full as the section

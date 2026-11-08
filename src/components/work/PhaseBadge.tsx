@@ -13,7 +13,7 @@ export default function PhaseBadge({
   className?: string;
 }) {
   const ongoing = phase === "ongoing";
-  const labels = { ongoing: "Aktif geliştirme", done: "Tamamlandı", paused: "Geliştirmeye ara verildi", archived: "Arşivlendi" };
+  const labels = { ongoing: "Devam ediyor", done: "Tamamlandı", paused: "Geliştirmeye ara verildi", archived: "Arşivlendi" };
   return (
     <span
       className={cn(

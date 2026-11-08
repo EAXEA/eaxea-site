@@ -86,7 +86,7 @@ export default async function CaseStudyPage({ params }: Params) {
           {study.url && (
             <Reveal delay={0.2} className="mt-10">
               <Button href={study.url} external>
-                Siteyi ziyaret et
+                {study.urlLabel ?? "Siteyi ziyaret et"}
               </Button>
             </Reveal>
           )}
