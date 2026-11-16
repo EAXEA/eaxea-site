@@ -139,8 +139,13 @@ export default async function CaseStudyPage({ params }: Params) {
       </section>
       )}
 
-      {/* Body: challenge / approach / outcome */}
-      <section className="mx-auto grid max-w-[1400px] gap-16 px-5 pb-28 md:grid-cols-12 md:px-8">
+      {/* Body: challenge / approach / outcome. Without a metrics strip the
+          meta grid would sit flush on this section, so it brings its own gap. */}
+      <section
+        className={`mx-auto grid max-w-[1400px] gap-16 px-5 pb-28 md:grid-cols-12 md:px-8 ${
+          study.metrics.length > 0 ? "" : "pt-20 md:pt-28"
+        }`}
+      >
         <div className="md:col-span-5">
           <Reveal>
             <p className="eyebrow mb-5">[ Problem ]</p>
