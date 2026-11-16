@@ -50,7 +50,7 @@ export const services: Service[] = [
     title: "Web Geliştirme",
     tagline: "Tasarımdan production'a uçtan uca",
     description:
-      "Next.js, TypeScript ve modern altyapıyla hızlı, güvenli ve sürdürülebilir ürünler. Hazır tema ya da şablon değil; tasarımı piksel hassasiyetinde, projene özel yazılmış koda döker, deploy ve performansa kadar sahiplenirim.",
+      "Next.js, TypeScript ve modern altyapıyla hızlı, güvenli ve sürdürülebilir ürünler. Hazır tema ya da şablon değil; tasarımı yapay zeka araçlarıyla piksel hassasiyetinde, projene özel yazılmış koda döker, deploy ve performansa kadar sahiplenirim.",
     deliverables: [
       "Sıfırdan özel (custom) kod, şablonsuz",
       "Next.js / TypeScript geliştirme",

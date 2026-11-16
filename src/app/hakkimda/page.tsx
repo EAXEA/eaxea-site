@@ -10,7 +10,7 @@ import ProcessSection from "@/components/sections/ProcessSection";
 import { Spark } from "@/components/ui/Logo";
 import { capabilities, principles, productionCredits } from "@/data/studio";
 
-export const metadata: Metadata = pageMetadata("Hakkımda", `Ben ${site.founder}. Web tarafında tasarlayıp kodluyorum, video tarafında çekimi yönetiyor, kurgu ve animasyon yapıyorum. Nasıl çalıştığım, neler yaptığım ve sürecim.`, "/hakkimda");
+export const metadata: Metadata = pageMetadata("Hakkımda", `Ben ${site.founder}. Web tarafında tasarlıyor, yapay zeka araçlarıyla kurup yayına alıyorum; video tarafında çekimi yönetiyor, kurgu ve animasyon yapıyorum. Nasıl çalıştığım, neler yaptığım ve sürecim.`, "/hakkimda");
 
 export default function HakkimdaPage() {
   return (
@@ -29,8 +29,10 @@ export default function HakkimdaPage() {
             Ben {site.founder}. Tasarım, kod ve kurgunun kesiştiği yerde
             çalışıyorum.{" "}
             <span className="text-muted">
-              {site.name} tek kişilik bağımsız bir stüdyo. Web işini ben
-              tasarlıyor, ben kodluyor, ben teslim ediyorum. Video işinde
+              {site.name} tek kişilik bağımsız bir stüdyo. Web işi eşe dosta,
+              çevremdeki küçük işletmelere site kurmakla başladı. Tasarımı
+              ben yapıyorum, kodu Claude ve ChatGPT ile birlikte yazıp yayına
+              alıyorum, teslimi ben yapıyorum. Video işinde
               kurgu masası bende; çekim gereken işte birlikte çalıştığım
               ekibi kurar, çekimi yönetirim. Muhatabın baştan sona ben olurum. Arada ajans, şablon
               ya da devir teslim yok.
