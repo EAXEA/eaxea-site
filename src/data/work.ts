@@ -90,9 +90,9 @@ export const work: CaseStudy[] = [
     year: "2026",
     role: ["Direction", "Editing", "AI Workflow"],
     stack: ["Canon EOS R6", "iPhone", "Yapay zeka destekli kurgu", "ffmpeg"],
-    url: "https://www.instagram.com/ozelcankayayildizlar/",
-    urlLabel: "Kurumun Instagram hesabı",
-    status: "Teslim edildi",
+    url: "https://www.instagram.com/ozelcankayayildizlar/reel/DfNoc_kuaBx/",
+    urlLabel: "Kurumun hesabında izle",
+    status: "Teslim edildi · Instagram'da yayında",
     phase: "done",
     summary:
       "Bir çocuk oyun evi için uçtan uca sosyal medya paketi: çekimden reels'e, kısa filmden reklama.",
@@ -108,7 +108,7 @@ export const work: CaseStudy[] = [
       "Müziği Meta Ses Koleksiyonu'ndan, Instagram ve Facebook lisansıyla seçtim",
     ],
     outcome: [
-      "Kurum paketi 17 Kasım 2026'da teslim edildi: 15 video, kapanış kartı ve kullanım kılavuzu",
+      "Kurum paketi 17 Kasım 2026'da teslim edildi: 15 video, kapanış kartı ve kullanım kılavuzu. İlk reels 1 Kasım'da kurumun hesabında yayımlandı",
       "Altı reels'lik seri, kurum tanıtım filmi, genel ve İngilizce reklamlar pakette. İngilizce atölyesi öğretmenine ayrı bir paket hazırlandı",
       "İngilizce atölyesi kısa filmi öğretmenin onayından geçti",
       "Tanıtım filmi ve reklamlar aynı görüntü arşivinden, yeni çekim yapılmadan üretildi",
