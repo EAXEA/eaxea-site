@@ -12,7 +12,7 @@ export const capabilities = [
   "WebGL / R3F",
   "Belgesel Kurgusu",
   "Performans & SEO",
-  "Animasyon / Blender",
+  "3D Animasyon / Blender + Claude",
   "Erişilebilirlik",
   "Yapay Zeka Destekli Üretim",
 ];
@@ -38,7 +38,7 @@ export const productionCredits: Credit[] = [
     title: "DİKİZ",
     tag: "Kısa film · Uygulayıcı yapımcı",
     year: "2026",
-    note: "Baran İsmail Ulaş'ın 19 sahnelik psikolojik dram kısa filminde prodüksiyonu yürüttüm: çekim takvimi, lokasyon keşfi, oyuncu koordinasyonu, izinler ve set güvenliği. İki günlük çekim planlandığı gibi tamamlandı.",
+    note: "Baran İsmail Ulaş'ın 19 sahnelik psikolojik dram kısa filminde prodüksiyonu yürüttüm: çekim takvimi, lokasyon keşfi, oyuncu koordinasyonu, izinler ve set güvenliği. Çekim 27-28 Temmuz 2026'da iki günde yapıldı.",
   },
   {
     title: "Ankara Montessori Akademi",
@@ -51,7 +51,7 @@ export const productionCredits: Credit[] = [
     title: "Oyun",
     tag: "Belgesel dizi · HBO Max",
     year: "2022",
-    note: "Video oyunlarının gelişimini konu alan belgesel dizide kamera ve post-prodüksiyon katkısı sağladım.",
+    note: "Video oyunlarının gelişimini konu alan belgesel dizide ikinci kamera ve insert görüntülerinde yer aldım.",
     href: "https://youtu.be/XOHLhHddhSE",
   },
   {
@@ -74,12 +74,6 @@ export const productionCredits: Credit[] = [
     year: "2021",
     note: "Suriyeli çocukların eğitimi temalı kurumsal videoda kurgu, montaj ve çok dilli içerik süreçlerinde görev aldım.",
     href: "https://fb.watch/7GEahUMqLo",
-  },
-  {
-    title: "Ceyhan Propan Terminali",
-    tag: "Tanıtım filmi · CAD animasyon overlay",
-    year: "2026",
-    note: "Endüstriyel tanıtım filmine mühendislik ölçülerini işleyen Blender overlay animasyonları.",
   },
 ];
 

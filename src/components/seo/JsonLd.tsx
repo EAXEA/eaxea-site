@@ -37,7 +37,7 @@ export default function JsonLd() {
       "Web Accessibility",
       "Video Production",
       "Video Editing (Adobe Premiere)",
-      "3D Animation (Blender)",
+      "AI-Assisted 3D Animation (Blender + Claude)",
     ],
     sameAs: site.socials
       .filter((s) => s.href.startsWith("http"))

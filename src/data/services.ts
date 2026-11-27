@@ -33,13 +33,13 @@ export const services: Service[] = [
     title: "Video ve Kurgu",
     tagline: "Çekimden reels'e, belgeselden reklama",
     description:
-      "Sosyal medya paketlerini uçtan uca üretiyorum: çekim planı, çekim yönetimi, reels, tanıtım filmi ve reklam. Arkasında belgesel ve kurumsal film kurgusunda geçen yıllar var. Reklam kurgusunda yapay zeka destekli bir iş akışı kullanırım, Blender ile animasyon ve teknik overlay eklerim.",
+      "Sosyal medya paketlerini uçtan uca üretiyorum: çekim planı, çekim yönetimi, reels, tanıtım filmi ve reklam. Arkasında belgesel ve kurumsal film kurgusunda geçen yıllar var. Reklam kurgusunda yapay zeka destekli bir iş akışı kullanırım. 3D animasyon ve teknik overlay'leri Claude ile Blender üzerinde, yapay zeka destekli olarak hazırlarım.",
     deliverables: [
       "Sosyal medya paketi (reels · kısa film · reklam)",
       "Çekim planı ve çekim yönetimi",
       "Yapay zeka destekli reklam kurgusu",
       "Belgesel & kurumsal video kurgusu",
-      "Animasyon & motion overlay (Blender)",
+      "3D animasyon & motion overlay (Blender + Claude)",
     ],
     accent: "var(--color-ember-3)",
     proof: { label: "Son iş: Çankaya Yıldızlar", href: "/work/cankaya-yildizlar" },

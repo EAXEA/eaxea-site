@@ -62,6 +62,7 @@ export const work: CaseStudy[] = [
       "Tailwind 4 token mimarisiyle tutarlı bir tipografi sistemi tasarladım",
       "Sepet, iyzico checkout, sipariş e-postaları ve admin paneliyle tam e-ticaret katmanını ekledim",
       "RLS, bcrypt ve OWASP denetimleriyle güvenliği baştan kurdum",
+      "Bekleyen siparişi iyzico'ya sorup uzlaştıran panel düğmesi ve her gün geri yükleme testinden geçen veritabanı yedeği ekledim",
     ],
     outcome: [
       "Atölyenin premium algısını yansıtan tutarlı bir marka dili",
@@ -69,8 +70,8 @@ export const work: CaseStudy[] = [
       "Paylaşıldığında öne çıkan otomatik OG görselleri",
     ],
     metrics: [
-      { label: "İlk katalogdaki eser", value: "56" },
-      { label: "Sürüm", value: "v2.0" },
+      { label: "İlk katalogda eser", value: "56" },
+      { label: "Sürüm", value: "v2.2" },
       { label: "Görsel boyutu (kaynağa göre)", value: "↓84%" },
     ],
     accent: "#FD755B",
@@ -91,8 +92,8 @@ export const work: CaseStudy[] = [
     stack: ["Canon EOS R6", "iPhone", "Yapay zeka destekli kurgu", "ffmpeg"],
     url: "https://www.instagram.com/ozelcankayayildizlar/",
     urlLabel: "Kurumun Instagram hesabı",
-    status: "Instagram'da yayında",
-    phase: "ongoing",
+    status: "Teslim edildi",
+    phase: "done",
     summary:
       "Bir çocuk oyun evi için uçtan uca sosyal medya paketi: çekimden reels'e, kısa filmden reklama.",
     intro:
@@ -101,19 +102,20 @@ export const work: CaseStudy[] = [
       "Çocuklarla dolu, akan bir günü sahneye dönüştürmeden yakalamak. Görüntüde veli yüzü olmamalıydı. Ekrandaki her gün, saat ve yaş bilgisi de kurumun teyit ettiği metne dayanmalıydı.",
     approach: [
       "Çekim planını kurdum ve çekimi yönettim. Dersleri kamera ve telefonla iki açıdan kaydettik",
-      "Yaklaşık 400 klibi tek tek taradım. Veli yüzü görünen planları kurgunun dışında tuttum",
+      "İki çekim gününün 472 klibini tek tek taradım. Veli yüzü görünen planları kurgunun dışında tuttum",
       "Reklam videolarını yapay zeka ile kurguladım: plan listesi ve kesimler koddan üretiliyor, her yeni sürüm bir öncekiyle kare ve ses bazında karşılaştırılıyor",
       "Ekran yazılarını Instagram'ın güvenli alanına yerleştirdim. Bilgileri yalnız kurumun onayladığı metinden aldım",
       "Müziği Meta Ses Koleksiyonu'ndan, Instagram ve Facebook lisansıyla seçtim",
     ],
     outcome: [
-      "Altı reels'lik seri teslim edildi, ilk reels kurumun hesabında yayında",
+      "Kurum paketi 17 Kasım 2026'da teslim edildi: 15 video, kapanış kartı ve kullanım kılavuzu",
+      "Altı reels'lik seri, kurum tanıtım filmi, genel ve İngilizce reklamlar pakette. İngilizce atölyesi öğretmenine ayrı bir paket hazırlandı",
       "İngilizce atölyesi kısa filmi öğretmenin onayından geçti",
-      "Tanıtım filmi ve reklamlar aynı görüntü arşivinden, yeni çekim yapılmadan üretiliyor",
+      "Tanıtım filmi ve reklamlar aynı görüntü arşivinden, yeni çekim yapılmadan üretildi",
     ],
     metrics: [
-      { label: "Reels", value: "6" },
-      { label: "Taranan klip", value: "~400" },
+      { label: "Teslim edilen video", value: "15" },
+      { label: "Taranan klip", value: "472" },
       { label: "Kısa film", value: "2:48" },
     ],
     accent: "#F5C542",
@@ -124,28 +126,28 @@ export const work: CaseStudy[] = [
     slug: "iklim-icin-ogret",
     title: "İklim için Öğret",
     client: "İklim için Değişen ve Dönüştüren Öğretmenler",
-    category: "Platform · Education",
+    category: "Website · Education",
     year: "2026",
-    role: ["Design", "Full-Stack"],
-    stack: ["Web", "Content System", "Vercel"],
-    url: "https://iklimicinogret.vercel.app",
+    role: ["Design", "Front-End"],
+    stack: ["Statik tek sayfa", "TR / EN", "Vercel"],
+    url: "https://www.iklimicinogret.org",
     status: "Yayında",
     phase: "done",
     summary:
-      "İklim için değişen öğretmenler için bir mesleki gelişim programı platformu.",
+      "İklim için değişen öğretmenler için bir mesleki gelişim programının iki dilli web sitesi.",
     intro:
-      "İklim için Değişen ve Dönüştüren Öğretmenler programı; öğretmenleri iklim okuryazarlığı etrafında bir araya getiren bir mesleki gelişim girişimi. Programın dijital evi olacak bir platform gerekiyordu.",
+      "İklim için Değişen ve Dönüştüren Öğretmenler programı; öğretmenleri iklim okuryazarlığı etrafında bir araya getiren bir mesleki gelişim girişimi. Programın dijital evi olacak bir site gerekiyordu.",
     challenge:
-      "Eğitim içeriğini, başvuru akışını ve program kimliğini tek bir net yapıda toplamak; geniş bir kitleye erişilebilir tutmak.",
+      "Program bilgisini, çıktıları, ekibi ve program kimliğini tek bir net yapıda toplamak; geniş bir kitleye iki dilde erişilebilir tutmak.",
     approach: [
-      "Program bilgisini açık bir bilgi mimarisinde organize ettim",
-      "Başvuru ve katılım akışını sadeleştirdim",
-      "Sürdürülebilir, içerik eklenebilir bir yapı kurdum",
+      "Program bilgisini, çıktıları ve ekibi tek sayfada açık bir bilgi mimarisiyle topladım",
+      "Sayfayı Türkçe ve İngilizce kurdum, açık ve koyu mod ekledim",
+      "Fotoğraf ve video galerisini, öğretmen el kitabı PDF'ini sayfaya bağladım",
     ],
     outcome: [
-      "Programın bilinirliğini artıran tek bir merkez",
-      "Erişilebilir ve mobil uyumlu deneyim",
-      "Kolay güncellenebilir içerik yapısı",
+      "Programın kendi alan adındaki tek dijital merkezi",
+      "Erişilebilir, mobil uyumlu ve iki dilli deneyim",
+      "Sunucu gerektirmeyen, bakımı kolay statik yapı",
     ],
     metrics: [],
     accent: "#54A8C6",
@@ -212,13 +214,13 @@ export const work: CaseStudy[] = [
     approach: [
       "Tüm metin, iletişim ve CTA verisini tek içerik kaynağında topladım; işletme bilgisi tek dosyadan güncelleniyor",
       "Glassmorphism'i kurala bağladım: cam etkisi sadece hero, navbar ve güven rozetlerinde",
-      "Mobilde sabit Ara/WhatsApp çubuğuyla dönüşümü her ekranda tek dokunuşa indirdim",
+      "Mobilde sabit alt çubukta tek birincil çağrıyı (Talep oluştur) öne çıkardım. Ara ve WhatsApp her ekranda tek dokunuş uzakta, ikincil olarak duruyor",
       "Prelaunch denetimiyle kontrastı AA'ya çektim; skip-link, form hatalarında odak yönetimi ekledim",
     ],
     outcome: [
       "İlk ziyarette 0,9 sn altında açılan, kaymayan bir sayfa",
       "JSON-LD, sitemap ve markalı OG görselleriyle tam SEO paketi",
-      "8 bölümlük, talep formuna akan dönüşüm kurgusu",
+      "9 bölümlük, talep formuna akan dönüşüm kurgusu",
     ],
     // Ölçüm 17.09.2026, canlı fixgo.vip, masaüstü Chrome / geniş bant, üç koşu:
     // soğuk 888ms, önbellek atlatılmış 700ms, sıcak 180ms. CLS üçünde de 0.0019.
@@ -226,7 +228,7 @@ export const work: CaseStudy[] = [
     metrics: [
       { label: "LCP (ilk ziyaret, masaüstü lab)", value: "0,9s" },
       { label: "CLS (üç koşu)", value: "0,002" },
-      { label: "Kurgu", value: "8 bölüm" },
+      { label: "Kurgu", value: "9 bölüm" },
     ],
     accent: "#ACE9FF",
     featured: true,
@@ -243,7 +245,7 @@ export const work: CaseStudy[] = [
     stack: ["Node.js render motoru", "Playwright", "ffmpeg", "Fraunces + Plex Mono"],
     url: "https://www.instagram.com/ayneninen/",
     urlLabel: "Instagram'da gör",
-    status: "Aktif yayın",
+    status: "Instagram'da yayında",
     phase: "ongoing",
     summary:
       "Instagram için Türkçe bir veri gazetesi: her kart ve reel koddan render ediliyor.",
@@ -258,7 +260,7 @@ export const work: CaseStudy[] = [
       "Metin taşma QA'i, sahne önizlemeleri ve kaynak atıflarını pipeline'ın içine gömdüm",
     ],
     outcome: [
-      "30 carousel + 13 reel, tamamı koddan: 161 kart hiç tasarım aracı açılmadan üretildi",
+      "30 carousel ve 13 reel üretildi, tamamı koddan: 30'u animasyonlu 161 kart hiç tasarım aracı açılmadan çıktı",
       "Tek komutla tüm arşivi yeniden üretebilen içerik altyapısı",
       "Hook → reveal → data → surprise kurgusuyla kodlanmış reel formatı",
     ],
@@ -274,7 +276,7 @@ export const work: CaseStudy[] = [
   {
     slug: "bass-assistant",
     title: "Bass Assistant",
-    client: "Kendi ürünüm · açık kaynak",
+    client: "Kendi ürünüm",
     category: "Product · Chrome Extension",
     year: "2026",
     role: ["Product", "Full-Stack", "AI-Assisted"],
@@ -284,7 +286,7 @@ export const work: CaseStudy[] = [
     summary:
       "Basçılar için ton motoru: Songsterr'den tek tıkla import, AI preset'leri ve sanal knob paneli.",
     intro:
-      "Bass Assistant, basçılar için bir Chrome eklentisi: Songsterr'deki tab listesini tek tıkla içe aktarıyor, her şarkı için ChatGPT ile ton preset'i üretiyor ve tonu Sire Marcus Miller V3 MA'nın sanal knob panelinde görselleştiriyor. Sıfır bağımlılık, build adımı yok.",
+      "Bass Assistant, basçılar için bir Chrome eklentisi: Songsterr'deki tab listesini tek tıkla içe aktarıyor, her şarkı için ChatGPT ile ton preset'i üretiyor ve tonu Sire Marcus Miller V3 MA'nın sanal knob panelinde görselleştiriyor. Çalışma zamanında hiçbir harici kütüphaneye bağlı değil.",
     challenge:
       "Dağınık AI araçlarını müzisyenin iş akışına gömülü, tek tıkla erişilebilir bir yardımcıya dönüştürmek; fiziksel bir enstrümanın kontrol hissini tarayıcıya taşımak.",
     approach: [
@@ -299,9 +301,9 @@ export const work: CaseStudy[] = [
       "Benzer-ton keşfi ve puanlamayla büyüyen kişisel ton kütüphanesi",
     ],
     metrics: [
-      { label: "Sürüm", value: "v5.6+" },
-      { label: "i18n anahtarı", value: "157" },
-      { label: "Harici bağımlılık", value: "0" },
+      { label: "Sürüm", value: "v5.7" },
+      { label: "i18n anahtarı (dil başına)", value: "232" },
+      { label: "Dış kütüphane", value: "0" },
     ],
     accent: "#FFA387",
     media: true,
@@ -364,12 +366,12 @@ export const work: CaseStudy[] = [
       "Apple HIG prensipleriyle yumuşak, okunaklı bir hiyerarşi tasarladım",
       "Glassmorphism katmanlarıyla derinlik ve premium his ekledim",
       "Sistem temasına uyan adaptif dark mode kurdum",
-      "Hizmet ve randevu akışını sade bir kullanıcı yolculuğuna indirdim",
+      "Hizmet sayfalarını sade bir kullanıcı yolculuğuna dizdim, randevuyu her hizmet sayfasında tek arama çağrısına bağladım",
     ],
     outcome: [
       "Markanın premium konumlandırmasını yansıtan modern bir portal yönü",
       "Cihazlar arası tutarlı, erişilebilir deneyim önerisi",
-      "Randevu için net ve hızlı bir dönüşüm akışı kurgusu",
+      "Randevu için hizmet sayfalarında net bir arama çağrısı",
     ],
     metrics: [],
     accent: "#8CC8DF",
