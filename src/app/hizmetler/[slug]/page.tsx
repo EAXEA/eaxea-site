@@ -131,7 +131,7 @@ export default async function ServiceDetailPage({ params }: Params) {
         {service.examples.map((e, i) => (
           <span key={e.href}>
             {i > 0 && ", "}
-            <Link href={e.href} className="text-fg underline decoration-line-strong underline-offset-4 hover:text-ember">{e.label}</Link>
+            <Link href={e.href} className="inline-flex min-h-11 items-center text-fg underline decoration-line-strong underline-offset-4 hover:text-ember">{e.label}</Link>
           </span>
         ))}
       </p>
