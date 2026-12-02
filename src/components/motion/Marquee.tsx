@@ -30,7 +30,7 @@ export default function Marquee({
 
   return (
     <div
-      className={cn("relative flex overflow-hidden", className)}
+      className={cn("relative flex overflow-hidden py-[clamp(0.5rem,1.6vw,1.25rem)]", className)}
       aria-hidden
     >
       <div

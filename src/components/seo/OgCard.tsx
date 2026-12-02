@@ -12,6 +12,8 @@ type Props = {
   footerRight: string;
   /** Hex used for the accent line and the background wash. */
   accent?: string;
+  /** locale for the uppercase display lines; "en" for brand names */
+  lang?: string;
 };
 
 /**
@@ -27,6 +29,7 @@ export default function OgCard({
   footerLeft,
   footerRight,
   accent = "#fd755b",
+  lang = "tr",
 }: Props) {
   // Long case titles would overflow at the display size, so the type shrinks
   // once a line gets wide rather than running off the card.
@@ -79,7 +82,7 @@ export default function OgCard({
             {/* Uppercased here, not with textTransform: the renderer has no
                 language context, so CSS would turn "için" into "IÇIN" instead
                 of the Turkish "İÇİN". The page itself is fine, lang="tr". */}
-            {line.toLocaleUpperCase("tr")}
+            {line.toLocaleUpperCase(lang)}
           </div>
         ))}
       </div>

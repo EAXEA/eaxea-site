@@ -11,7 +11,7 @@ export default function NotFound() {
           404
         </h1>
         <p className="max-w-sm text-muted">
-          Bu sahne henüz kurulmamış. Aradığın sayfa taşınmış ya da hiç var
+          Bu sahne henüz kurulmamış. Aradığınız sayfa taşınmış ya da hiç var
           olmamış olabilir.
         </p>
         <Button href="/">Ana sayfaya dön</Button>

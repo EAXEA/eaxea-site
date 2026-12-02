@@ -38,8 +38,8 @@ export default function HakkimdaPage() {
               ben yapıyorum, kodu Claude ve ChatGPT ile birlikte yazıp yayına
               alıyorum, teslimi ben yapıyorum. Video işinde
               kurgu masası bende; çekim gereken işte birlikte çalıştığım
-              ekibi kurar, çekimi yönetirim. Muhatabın baştan sona ben olurum. Arada ajans, şablon
-              ya da devir teslim yok.
+              ekibi kurar, çekimi yönetirim. Kod tarafında iş büyürse
+              projeye uygun bir ekip kurarım. Muhatabınız baştan sona ben olurum.
             </span>
           </p>
 
@@ -72,7 +72,7 @@ export default function HakkimdaPage() {
       <section className="border-y border-line bg-bg-2">
         <div className="mx-auto max-w-[1400px] px-5 py-24 md:px-8 md:py-32">
           <div className="mb-14">
-            <p className="eyebrow mb-5">[ İlkeler ]</p>
+            <p className="eyebrow mb-7">[ İlkeler ]</p>
             <AnimatedHeading
               as="h2"
               text="Nasıl çalışırım"
@@ -100,7 +100,7 @@ export default function HakkimdaPage() {
       >
         <div className="mb-14 flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
           <div>
-            <p className="eyebrow mb-5">[ Kamera arkası ]</p>
+            <p className="eyebrow mb-7">[ Kamera arkası ]</p>
             <AnimatedHeading
               as="h2"
               text="Ekran geçmişi"
@@ -122,7 +122,7 @@ export default function HakkimdaPage() {
               <span className="font-mono text-xs text-faint md:col-span-1">
                 {c.year}
               </span>
-              <h3 className="display text-xl uppercase md:col-span-3 md:text-2xl">
+              <h3 lang={c.titleLang} className="display text-xl uppercase md:col-span-3 md:text-2xl">
                 {c.title}
               </h3>
               <span className="font-mono text-[0.65rem] uppercase tracking-widest text-ember md:col-span-3">

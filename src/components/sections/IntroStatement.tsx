@@ -44,7 +44,8 @@ export default function IntroStatement() {
       <p className="eyebrow mb-8">[ Yaklaşım ]</p>
       <div
         ref={ref}
-        className="display max-w-5xl text-[clamp(1.7rem,4.2vw,3.4rem)] leading-[1.18] tracking-tight"
+        className="display max-w-5xl text-[clamp(1.7rem,4.2vw,3.4rem)] tracking-tight"
+        style={{ lineHeight: 1.2 }}
       >
         {words.map((w, i) => (
           <span key={i} data-w className="inline-block">

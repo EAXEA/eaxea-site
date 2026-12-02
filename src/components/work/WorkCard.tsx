@@ -37,6 +37,7 @@ export default function WorkCard({
               h1 and these titles, and skipping a level breaks the outline that
               screen reader users navigate by. */}
           <h2
+            lang={study.titleLang}
             className={cn(
               "display text-[clamp(2rem,6vw,4.5rem)] uppercase leading-[0.95]",
               "text-fg transition-transform duration-500 md:group-hover:translate-x-3"
@@ -72,7 +73,7 @@ export default function WorkCard({
       {/* mobile meta + accent line */}
       <div className="mt-3 flex items-center gap-3 md:hidden">
         <span
-          className="h-1.5 w-8 rounded-full"
+          className="h-1.5 w-8 shrink-0 rounded-full"
           style={{ background: study.accent }}
         />
         <span className="text-xs text-muted">

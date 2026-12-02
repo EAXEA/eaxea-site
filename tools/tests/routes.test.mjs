@@ -2,9 +2,10 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { work, listedWork } from '../../src/data/work.ts';
 import { site } from '../../src/lib/site.ts';
+import { servicePages } from '../../src/data/servicePages.ts';
 
 const base = process.env.TEST_BASE_URL;
-const pages = ['/', '/hakkimda', '/work', '/contact', '/kvkk', ...listedWork.map(item => `/work/${item.slug}`)];
+const pages = ['/', '/hizmetler', ...servicePages.map(s => `/hizmetler/${s.slug}`), '/hakkimda', '/work', '/contact', '/kvkk', ...listedWork.map(item => `/work/${item.slug}`)];
 
 // React escapes quotes and apostrophes inside attributes, so a brand such as
 // "MAIA'S WORKS" never appears literally in the markup. Decode before comparing.

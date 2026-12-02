@@ -7,7 +7,7 @@ export default function ProcessSection() {
     <section className="border-y border-line bg-bg-2">
       <div className="mx-auto max-w-[1400px] px-5 py-24 md:px-8 md:py-32">
         <div className="mb-14">
-          <p className="eyebrow mb-5">[ Süreç ]</p>
+          <p className="eyebrow mb-7">[ Süreç ]</p>
           <AnimatedHeading
             as="h2"
             text="Fikirden sahneye"

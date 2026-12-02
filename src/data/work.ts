@@ -3,6 +3,8 @@ export type Metric = { label: string; value: string };
 export type CaseStudy = {
   slug: string;
   title: string;
+  /** "en" when the brand is spelled with a dotless capital I (FIXGO, MAIAMARI) */
+  titleLang?: "en";
   client: string;
   category: string;
   year: string;
@@ -46,6 +48,7 @@ export const work: CaseStudy[] = [
   {
     slug: "maiamari-studio",
     title: "Maiamari Studio",
+    titleLang: "en",
     seoTitle: "Maiamari: E-ticaret Sitesi",
     client: "Maiamari Baskı Atölyesi",
     category: "Brand Site · E-Commerce",
@@ -205,6 +208,7 @@ export const work: CaseStudy[] = [
   {
     slug: "fixgo",
     title: "Fixgo",
+    titleLang: "en",
     seoTitle: "Fixgo: Mobil Öncelikli Landing Page",
     client: "Fixgo Teknik Servis & Kurye",
     category: "Landing · Conversion",
@@ -285,6 +289,7 @@ export const work: CaseStudy[] = [
   {
     slug: "bass-assistant",
     title: "Bass Assistant",
+    titleLang: "en",
     client: "Kendi ürünüm",
     category: "Product · Chrome Extension",
     year: "2026",
@@ -358,6 +363,7 @@ export const work: CaseStudy[] = [
     slug: "vetvital",
     listed: false,
     title: "VetVital",
+    titleLang: "en",
     client: "VetVital Veteriner Kliniği",
     category: "Concept · Product Site",
     year: "2026",
@@ -454,6 +460,9 @@ export const work: CaseStudy[] = [
     accent: "#FD755B",
   },
 ];
+
+/** Category lines are English unless they carry a Turkish letter. */
+export const categoryLang = (category: string) => (/[çğıöşüÇĞİÖŞÜ]/.test(category) ? undefined : "en");
 
 /** Cases shown in the showcase, the sitemap and prev/next navigation. */
 export const listedWork = work.filter((w) => w.listed !== false);

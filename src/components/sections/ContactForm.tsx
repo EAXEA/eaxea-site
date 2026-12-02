@@ -21,7 +21,7 @@ export default function ContactForm() {
     const email = String(f.get("email") || "").trim();
     const message = String(f.get("message") || "").trim();
     if (!name || !message) {
-      setFeedback("Lütfen adını ve proje açıklamasını boş bırakma.");
+      setFeedback("Lütfen adınızı ve proje açıklamasını yazın.");
       const field = form.elements.namedItem(!name ? "name" : "message");
       if (field instanceof HTMLElement) field.focus();
       return null;
@@ -40,7 +40,7 @@ export default function ContactForm() {
     window.location.href = `mailto:${site.email}?subject=${encodeURIComponent(
       subject
     )}&body=${encodeURIComponent(body)}`;
-    setFeedback("E-posta uygulamanda taslağı göndererek işlemi tamamlayabilirsin. Uygulama açılmadıysa mesajı kopyala seçeneğini kullan. Bu form tek başına e-posta göndermez.");
+    setFeedback("E-posta uygulamanızda taslağı göndererek işlemi tamamlayabilirsiniz. Uygulama açılmadıysa Mesajı kopyala düğmesini kullanın. Bu form tek başına e-posta göndermez.");
   };
 
   const copyDraft = async () => {
@@ -51,11 +51,11 @@ export default function ContactForm() {
     const text = `Alıcı: ${site.email}\nKonu: ${content.subject}\n\n${content.body}`;
     try {
       await navigator.clipboard.writeText(text);
-      setFeedback("Mesaj kopyalandı. Kullandığın e-posta hizmetine yapıştırıp gönderebilirsin.");
+      setFeedback("Mesaj kopyalandı. Kullandığınız e-posta hizmetine yapıştırıp gönderebilirsiniz.");
       setDraft("");
     } catch {
       setDraft(text);
-      setFeedback("Otomatik kopyalama kullanılamıyor. Aşağıdaki hazır mesajı seçip kopyalayabilirsin.");
+      setFeedback("Otomatik kopyalama kullanılamıyor. Aşağıdaki hazır mesajı seçip kopyalayabilirsiniz.");
     }
   };
 
@@ -64,13 +64,13 @@ export default function ContactForm() {
 
   return (
     <form ref={formRef} onSubmit={onSubmit} onChange={() => { setFeedback(""); setDraft(""); }} className="flex flex-col gap-6" aria-describedby="contact-help">
-      <noscript><p className="text-sm text-muted">Taslak hazırlamak için JavaScript gerekir. Doğrudan <a className="underline" href={`mailto:${site.email}`}>{site.email}</a> adresine yazabilirsin.</p></noscript>
+      <noscript><p className="text-sm text-muted">Taslak hazırlamak için JavaScript gerekir. Doğrudan <a className="underline" href={`mailto:${site.email}`}>{site.email}</a> adresine yazabilirsiniz.</p></noscript>
       <div className="grid gap-6 md:grid-cols-2">
         <label className="flex flex-col gap-2">
           <span className="font-mono text-xs uppercase tracking-widest text-muted">
             İsim
           </span>
-          <input name="name" autoComplete="name" maxLength={100} required placeholder="Adın" className={field} />
+          <input name="name" autoComplete="name" maxLength={100} required placeholder="Adınız" className={field} />
         </label>
         <label className="flex flex-col gap-2">
           <span className="font-mono text-xs uppercase tracking-widest text-muted">
@@ -82,7 +82,7 @@ export default function ContactForm() {
             autoComplete="email"
             maxLength={254}
             required
-            placeholder="sen@ornek.com"
+            placeholder="ad@ornek.com"
             className={field}
           />
         </label>
@@ -123,7 +123,7 @@ export default function ContactForm() {
           required
           rows={5}
           maxLength={1500}
-          placeholder="Birkaç cümleyle ne hayal ettiğini anlat…"
+          placeholder="Birkaç cümleyle ne hayal ettiğinizi anlatın…"
           className={`${field} resize-none`}
         />
       </label>
@@ -141,11 +141,11 @@ export default function ContactForm() {
       <p role="status" aria-live="polite" className="text-sm text-muted">{feedback}</p>
       {draft && <label className="flex flex-col gap-2 text-sm text-muted">Hazır mesaj<textarea readOnly value={draft} onFocus={(event) => event.currentTarget.select()} rows={8} className={field} /></label>}
       <p id="contact-help" className="text-xs leading-relaxed text-faint">
-        Form, mail uygulamanı hazır bir mesajla açar. Dilersen doğrudan{" "}
+        Form, e-posta uygulamanızı hazır bir mesajla açar. Dilerseniz doğrudan{" "}
         <a href={`mailto:${site.email}`} className="text-muted underline">
           {site.email}
         </a>{" "}
-        adresine de yazabilirsin. Yazdıkların yalnızca sana dönüş yapmak için kullanılır;
+        adresine de yazabilirsiniz. Yazdıklarınız yalnızca size dönüş yapmak için kullanılır;
         ayrıntı <a href="/kvkk" className="text-muted underline">aydınlatma metninde</a>.
       </p>
     </form>

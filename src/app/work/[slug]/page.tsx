@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { work, getCaseStudy, adjacentWork } from "@/data/work";
+import { work, getCaseStudy, adjacentWork, categoryLang } from "@/data/work";
 import { pageMetadata } from "@/lib/metadata";
 import Reveal from "@/components/motion/Reveal";
 import AnimatedHeading from "@/components/motion/AnimatedHeading";
@@ -49,14 +49,14 @@ export default async function CaseStudyPage({ params }: Params) {
         ]}
       />
       {/* Hero */}
-      <header className="relative overflow-hidden px-5 pb-16 pt-36 md:px-8 md:pb-24 md:pt-44">
+      <header className="relative overflow-hidden pb-16 pt-36 md:pb-24 md:pt-44">
         <div
           className="pointer-events-none absolute inset-x-0 top-0 -z-10 h-[60vh] opacity-30 blur-[100px]"
           style={{
             background: `radial-gradient(60% 60% at 50% 0%, ${study.accent}, transparent 70%)`,
           }}
         />
-        <div className="mx-auto max-w-[1400px]">
+        <div className="mx-auto max-w-[1400px] px-5 md:px-8">
           <Link
             href="/work"
             className="mb-10 inline-flex items-center gap-2 text-sm text-muted transition-colors hover:text-fg"
@@ -64,8 +64,8 @@ export default async function CaseStudyPage({ params }: Params) {
             <span aria-hidden>←</span> Tüm işler
           </Link>
 
-          <div className="mb-6 flex flex-wrap items-center gap-3">
-            <p className="eyebrow">{study.category}</p>
+          <div className="mb-8 flex flex-wrap items-center gap-3 md:mb-12">
+            <p className="eyebrow" lang={categoryLang(study.category)}>{study.category}</p>
             <span
               className="rounded-full border px-3 py-1 font-mono text-[0.65rem] uppercase tracking-widest"
               style={{
@@ -80,6 +80,7 @@ export default async function CaseStudyPage({ params }: Params) {
           <AnimatedHeading
             as="h1"
             text={study.title}
+            lang={study.titleLang}
             className="text-[clamp(3rem,12vw,10rem)] uppercase"
           />
           <Reveal delay={0.1}>
@@ -205,7 +206,7 @@ export default async function CaseStudyPage({ params }: Params) {
           <span className="font-mono text-xs uppercase tracking-widest text-muted">
             Sıradaki proje
           </span>
-          <span className="display text-[clamp(2.5rem,8vw,6rem)] uppercase text-fg transition-colors group-hover:text-ember">
+          <span lang={next.titleLang} className="display text-[clamp(2.5rem,8vw,6rem)] uppercase text-fg transition-colors group-hover:text-ember">
             {next.title}
           </span>
         </Link>

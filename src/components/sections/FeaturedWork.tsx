@@ -8,7 +8,7 @@ export default function FeaturedWork() {
     <section className="mx-auto max-w-[1400px] px-5 py-24 md:px-8 md:py-32">
       <div className="mb-14 flex items-end justify-between gap-6">
         <div>
-          <p className="eyebrow mb-5">[ Seçili işler ]</p>
+          <p className="eyebrow mb-7">[ Seçili işler ]</p>
           <AnimatedHeading
             as="h2"
             text="Sahnedeki işler"

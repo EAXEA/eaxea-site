@@ -17,7 +17,7 @@ export const services: Service[] = [
     title: "Web Tasarımı",
     tagline: "Premium, motion-first arayüzler",
     description:
-      "Markanın karakterini taşıyan, cesur ama okunaklı arayüzler. Tipografi, ritim ve hareketi tek bir sinematik dile çeviririm.",
+      "Markanızın karakterini taşıyan, cesur ama okunaklı arayüzler. Tipografi, ritim ve hareketi tek bir sinematik dile çeviririm.",
     deliverables: [
       "Art direction & görsel dil",
       "Design system & token mimarisi",
@@ -33,7 +33,7 @@ export const services: Service[] = [
     title: "Video ve Kurgu",
     tagline: "Çekimden reels'e, belgeselden reklama",
     description:
-      "Sosyal medya paketlerini uçtan uca üretiyorum: çekim planı, çekim yönetimi, reels, tanıtım filmi ve reklam. Arkasında belgesel ve kurumsal film kurgusunda geçen yıllar var. Reklam kurgusunda yapay zeka destekli bir iş akışı kullanırım. 3D animasyon ve teknik overlay'leri Claude ile Blender üzerinde, yapay zeka destekli olarak hazırlarım.",
+      "Sosyal medya paketlerini uçtan uca üretiyorum: çekim planı, çekim yönetimi, reels, tanıtım filmi ve reklam. Arkasında belgesel ve kurumsal film kurgusunda geçen yıllar var. Kurguyu Adobe Premiere Pro'da yaparım, işi hızlandırdığı yerde yapay zeka araçlarını da kullanırım. 3D animasyon ve teknik overlay'leri Claude ile Blender üzerinde, yapay zeka destekli olarak hazırlarım.",
     deliverables: [
       "Sosyal medya paketi (reels · kısa film · reklam)",
       "Çekim planı ve çekim yönetimi",
@@ -50,7 +50,7 @@ export const services: Service[] = [
     title: "Web Geliştirme",
     tagline: "Tasarımdan production'a uçtan uca",
     description:
-      "Next.js, TypeScript ve modern altyapıyla hızlı, güvenli ve sürdürülebilir ürünler. Hazır tema ya da şablon değil; tasarımı yapay zeka araçlarıyla piksel hassasiyetinde, projene özel yazılmış koda döker, deploy ve performansa kadar sahiplenirim.",
+      "Next.js, TypeScript ve modern altyapıyla hızlı, güvenli ve sürdürülebilir ürünler. Hazır tema ya da şablon değil; tasarımı yapay zeka araçlarıyla piksel hassasiyetinde, projenize özel yazılmış koda döker, deploy ve performansa kadar sahiplenirim.",
     deliverables: [
       "Sıfırdan özel (custom) kod, şablonsuz",
       "Next.js / TypeScript geliştirme",

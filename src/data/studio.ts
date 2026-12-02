@@ -19,6 +19,7 @@ export const capabilities = [
 
 export type Credit = {
   title: string;
+  titleLang?: "en";
   tag: string;
   year: string;
   note: string;
@@ -70,6 +71,7 @@ export const productionCredits: Credit[] = [
   },
   {
     title: "European Union in Turkey",
+    titleLang: "en",
     tag: "Kurumsal video",
     year: "2021",
     note: "Suriyeli çocukların eğitimi temalı kurumsal videoda kurgu, montaj ve çok dilli içerik süreçlerinde görev aldım.",
@@ -93,7 +95,7 @@ export const principles: Principle[] = [
     d: "Görsel iddia ile performans birlikte gelir. Mobilde de hızlı, hafif ve sağlam.",
   },
   {
-    t: "Şablon değil, özel kod",
-    d: "Hazır tema veya site kurucu yok. Her proje sıfırdan, sana özel yazılan kodla kurulur. Sahibi, hızı ve sınırları senin olur.",
+    t: "Özel kod, ihtiyaca göre",
+    d: "Siteyi size özel yazılan kodla kurarım. Bütçe ve ihtiyaç daha basit bir çözümü gerektiriyorsa onu öneririm.",
   },
 ];

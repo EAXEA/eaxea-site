@@ -1,7 +1,7 @@
 import Marquee from "@/components/motion/Marquee";
 
 const items = [
-  "Web Design",
+  "Web Tasarım",
   "Video Prodüksiyon",
   "Full-Stack",
   "Kurgu & Montaj",
@@ -9,7 +9,7 @@ const items = [
   "Reels & Shorts",
   "Yapay Zeka Destekli",
   "Çekim Yönetimi",
-  "Motion",
+  "Hareketli Grafik",
   "Tanıtım Filmi",
   "SEO",
   "Blender",
@@ -17,7 +17,7 @@ const items = [
 
 export default function MarqueeStrip() {
   return (
-    <section className="border-y border-line bg-bg-2 py-8 md:py-12">
+    <section className="border-y border-line bg-bg-2 py-6 md:py-8">
       <Marquee items={items} duration={32} />
     </section>
   );

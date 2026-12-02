@@ -1,7 +1,8 @@
 import { expect, test, type Page } from "@playwright/test";
 import { listedWork } from "../src/data/work";
+import { servicePages } from "../src/data/servicePages";
 
-const pages = ["/", "/hakkimda", "/work", "/contact", "/kvkk", ...listedWork.map((w) => `/work/${w.slug}`)];
+const pages = ["/", "/hizmetler", ...servicePages.map((s) => `/hizmetler/${s.slug}`), "/hakkimda", "/work", "/contact", "/kvkk", ...listedWork.map((w) => `/work/${w.slug}`)];
 
 // Phone, tablet, laptop and a wide monitor. The header bug only showed past
 // the 1400px content cap, so the wide one is not optional.
@@ -140,5 +141,44 @@ test.describe("mobile menu", () => {
     await page.keyboard.press("Escape");
     await expect(menu).toBeHidden();
     await expect(toggle).toBeFocused();
+  });
+});
+
+test.describe("display type", () => {
+  // The reveal masks clip to a tight line box, and gradient text only paints
+  // inside its own box. Turkish capitals are taller than
+  // that, so a tight mask cuts the dots off İ Ö Ü on every heading at once.
+  test("no heading loses the top or bottom of its letters to a mask", async ({ page }) => {
+    await page.emulateMedia({ reducedMotion: "reduce" });
+    const clipped: string[] = [];
+    for (const path of pages) {
+      await open(page, path);
+      const found = await page.evaluate(() => {
+        const ctx = document.createElement("canvas").getContext("2d")!;
+        const out: string[] = [];
+        for (const el of document.querySelectorAll<HTMLElement>("[data-word], [data-hero-line] > span, .marquee-track .display")) {
+          const mask = el.closest<HTMLElement>(".overflow-hidden");
+          if (!mask) continue;
+          const cs = getComputedStyle(el);
+          const raw = (el.textContent ?? "").trim();
+          const lang = el.closest("[lang]")?.getAttribute("lang") ?? "tr";
+          const text = cs.textTransform === "uppercase" ? raw.toLocaleUpperCase(lang) : raw;
+          ctx.font = `${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`;
+          const ink = ctx.measureText(text);
+          const probe = document.createElement("span");
+          probe.style.cssText = "display:inline-block;width:0;height:0";
+          el.insertBefore(probe, el.firstChild);
+          const baseline = probe.getBoundingClientRect().bottom;
+          probe.remove();
+          const boxes = [mask, ...(el.matches(".gradient-text") ? [el] : [])].map((b) => b.getBoundingClientRect());
+          const top = Math.max(...boxes.map((b) => b.top)) - (baseline - ink.actualBoundingBoxAscent);
+          const bottom = baseline + ink.actualBoundingBoxDescent - Math.min(...boxes.map((b) => b.bottom));
+          if (top > 1 || bottom > 1) out.push(`${text}: top ${top.toFixed(1)}px, bottom ${bottom.toFixed(1)}px`);
+        }
+        return [...new Set(out)];
+      });
+      clipped.push(...found.map((f) => `${path} ${f}`));
+    }
+    expect(clipped).toEqual([]);
   });
 });

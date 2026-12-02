@@ -11,7 +11,7 @@ export default function Footer() {
       <div className="mx-auto max-w-[1400px] px-5 md:px-8">
         {/* CTA */}
         <div className="flex flex-col gap-10 pb-20">
-          <p className="eyebrow">Bir fikrin mi var?</p>
+          <p className="eyebrow">Bir fikriniz mi var?</p>
           <AnimatedHeading
             as="h2"
             text="Hadi sahneye çıkaralım."
@@ -19,7 +19,7 @@ export default function Footer() {
           />
           <Reveal>
             <Button href="/contact" className="text-base">
-              Projeni anlat
+              Projenizi anlatın
             </Button>
           </Reveal>
         </div>
@@ -71,7 +71,7 @@ export default function Footer() {
 
         <div className="flex flex-col items-start justify-between gap-4 py-8 font-mono text-xs uppercase tracking-widest text-faint md:flex-row md:items-center">
           <span>
-            © {new Date().getFullYear()} <span className="normal-case">{site.name}</span> · {site.legalName} · {site.founder}
+            © {new Date().getFullYear()} <span className="normal-case">{site.name}</span> · <span lang="en">{site.legalName}</span> · {site.founder}
           </span>
           <span>{site.location}</span>
         </div>

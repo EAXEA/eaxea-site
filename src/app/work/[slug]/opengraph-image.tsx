@@ -25,6 +25,7 @@ export default async function OG({ params }: { params: Promise<{ slug: string }>
       <OgCard
         eyebrow={study.category}
         lines={[study.title]}
+        lang={study.titleLang}
         accent={study.accent}
         footerLeft={study.summary}
         footerRight={study.year}

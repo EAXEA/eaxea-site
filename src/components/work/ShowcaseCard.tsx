@@ -62,7 +62,7 @@ export default function ShowcaseCard({
           >
             {study.status}
           </span>
-          <h3 className="display text-[clamp(1.2rem,1.7vw,1.7rem)] uppercase leading-[0.95] text-fg">
+          <h3 lang={study.titleLang} className="display text-[clamp(1.2rem,1.7vw,1.7rem)] uppercase leading-[0.95] text-fg">
             {study.title}
           </h3>
           <p className="mt-1.5 text-xs text-fg/65">{study.category}</p>
@@ -75,7 +75,7 @@ export default function ShowcaseCard({
 
       {/* mobile caption — album-cover style */}
       <div className="mt-2 md:hidden">
-        <h3 className="display text-xs uppercase leading-tight text-fg">
+        <h3 lang={study.titleLang} className="display text-xs uppercase leading-tight text-fg">
           {study.title}
         </h3>
         <p className="mt-0.5 truncate text-[0.65rem] text-muted">

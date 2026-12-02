@@ -17,7 +17,7 @@ export default function Hero() {
 
       // Intro: lines rise in sequence.
       gsap.from("[data-hero-line] > span", {
-        yPercent: 120,
+        yPercent: 150,
         duration: 1.2,
         ease: "power4.out",
         stagger: 0.12,
@@ -51,13 +51,13 @@ export default function Hero() {
   return (
     <section
       ref={root}
-      className="relative flex min-h-[100svh] flex-col justify-center overflow-hidden px-5 pt-28 md:px-8"
+      className="relative flex min-h-[100svh] flex-col justify-center overflow-hidden pb-16 pt-28"
     >
       <HeroBackground />
 
       <div
         data-hero-copy
-        className="relative mx-auto w-full max-w-[1400px]"
+        className="relative mx-auto w-full max-w-[1400px] px-5 md:px-8"
       >
         <div
           data-hero-fade
@@ -69,10 +69,10 @@ export default function Hero() {
           </span>
         </div>
 
-        <h1 className="display text-[clamp(2.8rem,11vw,9.5rem)] uppercase">
+        <h1 className="display text-[clamp(2.8rem,min(11vw,14svh),9.5rem)] uppercase" style={{ lineHeight: 1 }}>
           {site.headline.map((line, i) => (
-            <span key={line} data-hero-line className="block overflow-hidden">
-              <span className={i === 1 ? "block gradient-text" : "block"}>{line}</span>
+            <span key={line} data-hero-line className="block overflow-hidden -mb-[0.16em] -mt-[0.24em] pb-[0.16em] pt-[0.24em]">
+              <span className={i === 1 ? "gradient-text -mb-[0.16em] -mt-[0.24em] block pb-[0.16em] pt-[0.24em]" : "block"}>{line}</span>
             </span>
           ))}
         </h1>

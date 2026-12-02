@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import type { CaseStudy } from "@/data/work";
+import { categoryLang } from "@/data/work";
 import GradientCover from "@/components/work/GradientCover";
 import { useShowcaseVideo } from "@/hooks/useShowcaseVideo";
 
@@ -97,7 +98,7 @@ export default function CaseCover({ study }: { study: CaseStudy }) {
         </button>
       )}
 
-      <span className="absolute bottom-4 left-4 font-mono text-[0.6rem] uppercase tracking-widest text-white/65">
+      <span lang={categoryLang(study.category)} className="absolute bottom-4 left-4 hidden md:block font-mono text-[0.6rem] uppercase tracking-widest text-white/65">
         {study.category} · {study.year}
       </span>
     </div>

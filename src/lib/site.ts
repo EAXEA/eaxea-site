@@ -22,9 +22,9 @@ export const site = {
   // `description`, which is long-form copy shown on /hakkimda and in JSON-LD.
   seoTitle: "Web Tasarım ve Video Prodüksiyon, Ankara",
   seoDescription:
-    "Ankara'da web sitesi tasarlayıp yayına alıyor, reels ve tanıtım filmi üretiyorum. Her iş projeye özel, şablon yok. Projenizi anlatın, birlikte planlayalım.",
+    "Ankara'da web sitesi tasarlayıp yayına alıyor, reels ve tanıtım filmi üretiyorum. Projenizi anlatın, ihtiyacınıza uygun çözümü birlikte planlayalım.",
   description:
-    "MAIA'S WORKS, Cihan Şenocak'ın bağımsız tasarım ve geliştirme çalışması. Web tarafında landing page'den kurumsal siteye, katalog platformundan tarayıcı eklentisine kadar projeyi tasarlıyor, Claude ve ChatGPT gibi yapay zeka araçlarıyla sıfırdan kurup yayına alıyorum. Video tarafında sosyal medya paketlerini uçtan uca üretiyorum: çekim yönetimi, reels, tanıtım filmi ve yapay zeka destekli reklam kurgusu. Arkasında belgesel, kurumsal film ve HBO Max yapımı bir dizide geçen yıllar var. Şablon yok, her iş projeye özel.",
+    "MAIA'S WORKS, Cihan Şenocak'ın bağımsız tasarım ve geliştirme çalışması. Web tarafında landing page'den kurumsal siteye, katalog platformundan tarayıcı eklentisine kadar projeyi tasarlıyor, Claude ve ChatGPT gibi yapay zeka araçlarıyla sıfırdan kurup yayına alıyorum. Video tarafında sosyal medya paketlerini uçtan uca üretiyorum: çekim yönetimi, reels, tanıtım filmi ve yapay zeka destekli reklam kurgusu. Arkasında belgesel, kurumsal film ve HBO Max yapımı bir dizide geçen yıllar var. Her işi ihtiyaca göre planlarım.",
   // Public URL. maias.works went live 18.09.2026; the two vercel.app production
   // aliases 308 to it (see next.config.ts), so this stays the single canonical.
   url: "https://maias.works",
@@ -45,6 +45,7 @@ export const site = {
     },
   ],
   nav: [
+    { label: "Hizmetler", href: "/hizmetler" },
     { label: "Hakkımda", href: "/hakkimda" },
     { label: "İşler", href: "/work" },
     { label: "İletişim", href: "/contact" },

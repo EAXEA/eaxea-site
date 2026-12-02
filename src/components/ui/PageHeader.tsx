@@ -12,7 +12,7 @@ export default function PageHeader({
 }) {
   return (
     <header className="mx-auto max-w-[1400px] px-5 pb-12 pt-36 md:px-8 md:pb-20 md:pt-44">
-      <p className="eyebrow mb-6">{eyebrow}</p>
+      <p className="eyebrow mb-8 md:mb-10">{eyebrow}</p>
       <AnimatedHeading
         as="h1"
         text={title}

@@ -134,7 +134,10 @@ html.lenis body {
 .display {
   font-family: var(--font-display);
   font-weight: 700;
-  line-height: 0.92;
+  /* Turkish capitals carry dots above and cedillas below; tighter than this
+     and wrapped headings touch (ÇANKAYA / YILDIZLAR). Unlayered on purpose, so
+     it also wins over the line-height that text-* utilities bring along. */
+  line-height: 1.08;
   letter-spacing: -0.03em;
   text-wrap: balance;
 }
@@ -294,5 +297,42 @@ html.lenis body {
     opacity: 1 !important;
     visibility: visible !important;
     transform: none !important;
+  }
+}
+
+/* ------------------------------------------------------------------ */
+/*  Service pages: editing timeline                                    */
+/* ------------------------------------------------------------------ */
+.timeline-ruler {
+  background-image:
+    repeating-linear-gradient(90deg, var(--color-line-strong) 0 1px, transparent 1px 80px),
+    repeating-linear-gradient(90deg, var(--color-line) 0 1px, transparent 1px 16px);
+  background-size: 100% 100%, 100% 40%;
+  background-position: 0 0, 0 100%;
+  background-repeat: no-repeat;
+}
+.timeline-playhead {
+  position: absolute;
+  inset-block: 0;
+  left: 0;
+  width: 2px;
+  background: var(--color-ember);
+  pointer-events: none;
+  animation: playhead 2.4s var(--ease-out-expo) 0.4s both;
+}
+.timeline-playhead::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -5px;
+  border: 6px solid transparent;
+  border-top: 9px solid var(--color-ember);
+}
+@keyframes playhead {
+  from {
+    left: 0;
+  }
+  to {
+    left: calc(var(--cut) - 1px);
   }
 }
