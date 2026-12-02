@@ -18,6 +18,11 @@ export const site = {
     "Siteyi tasarlar, yapay zeka araçlarıyla kurup yayına alırım. Videoda çekimi yönetir, kurgusunu yaparım. İkisi de işinizi doğru anlatsın diye.",
   // Positioning line used in meta + footer.
   positioning: "Web tasarımı · Video prodüksiyonu · Full-stack · Sosyal medya paketi",
+  // Search-result title and snippet for the home page. Kept apart from
+  // `description`, which is long-form copy shown on /hakkimda and in JSON-LD.
+  seoTitle: "Web Tasarım ve Video Prodüksiyon, Ankara",
+  seoDescription:
+    "Ankara'da web sitesi tasarlayıp yayına alıyor, reels ve tanıtım filmi üretiyorum. Her iş projeye özel, şablon yok. Projenizi anlatın, birlikte planlayalım.",
   description:
     "MAIA'S WORKS, Cihan Şenocak'ın bağımsız tasarım ve geliştirme çalışması. Web tarafında landing page'den kurumsal siteye, katalog platformundan tarayıcı eklentisine kadar projeyi tasarlıyor, Claude ve ChatGPT gibi yapay zeka araçlarıyla sıfırdan kurup yayına alıyorum. Video tarafında sosyal medya paketlerini uçtan uca üretiyorum: çekim yönetimi, reels, tanıtım filmi ve yapay zeka destekli reklam kurgusu. Arkasında belgesel, kurumsal film ve HBO Max yapımı bir dizide geçen yıllar var. Şablon yok, her iş projeye özel.",
   // Public URL. maias.works went live 18.09.2026; the two vercel.app production

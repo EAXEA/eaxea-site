@@ -32,10 +32,10 @@ const mono = JetBrains_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: `${site.name} · ${site.role}`,
+    default: `${site.seoTitle} · ${site.name}`,
     template: `%s · ${site.name}`,
   },
-  description: site.description,
+  description: site.seoDescription,
   authors: [{ name: site.founder }],
   creator: site.founder,
   alternates: { canonical: "/" },
@@ -44,13 +44,13 @@ export const metadata: Metadata = {
     locale: site.locale,
     url: site.url,
     siteName: site.name,
-    title: `${site.name} · ${site.role}`,
-    description: site.description,
+    title: `${site.seoTitle} · ${site.name}`,
+    description: site.seoDescription,
   },
   twitter: {
     card: "summary_large_image",
-    title: `${site.name} · ${site.role}`,
-    description: site.description,
+    title: `${site.seoTitle} · ${site.name}`,
+    description: site.seoDescription,
   },
   robots: { index: true, follow: true },
 };

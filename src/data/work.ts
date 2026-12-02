@@ -17,6 +17,10 @@ export type CaseStudy = {
   phase: "done" | "ongoing" | "paused" | "archived";
   /** false keeps the case routable but out of the showcase and the sitemap */
   listed?: boolean;
+  /** search-result title; falls back to title. The brand suffix is added later */
+  seoTitle?: string;
+  /** search-result snippet; falls back to summary */
+  seoDescription?: string;
   /** one-line teaser for cards */
   summary: string;
   /** opening paragraph on the case page */
@@ -42,6 +46,7 @@ export const work: CaseStudy[] = [
   {
     slug: "maiamari-studio",
     title: "Maiamari Studio",
+    seoTitle: "Maiamari: E-ticaret Sitesi",
     client: "Maiamari Baskı Atölyesi",
     category: "Brand Site · E-Commerce",
     year: "2026",
@@ -51,7 +56,7 @@ export const work: CaseStudy[] = [
     status: "Yayında",
     phase: "ongoing",
     summary:
-      "Bir baskı atölyesini galeri hissi veren markaya, sonra kendi mağazasına çevirdik.",
+      "Bir baskı atölyesini tutarlı bir markaya, sonra kendi mağazasına çevirdik.",
     intro:
       "Maiamari, fiziksel baskı işini dijitalde de hissettirmek isteyen bir atölye. İlk faz atölyenin estetik dünyasını bir sanat galerisi gibi gezdirmekti; ikinci fazda sitenin üstüne sepetten iyzico ödemesine ve yönetim paneline kadar kendi e-ticaret altyapısını kurduk.",
     challenge:
@@ -85,6 +90,7 @@ export const work: CaseStudy[] = [
     // Instagram/Facebook only). Keep both rules if the media is ever redone.
     slug: "cankaya-yildizlar",
     title: "Çankaya Yıldızlar",
+    seoTitle: "Çankaya Yıldızlar: Sosyal Medya Paketi",
     client: "Özel Çankaya Yıldızlar Çocuk Etkinlik ve Oyun Evi",
     category: "Social Media · Video Package",
     year: "2026",
@@ -125,6 +131,7 @@ export const work: CaseStudy[] = [
   {
     slug: "iklim-icin-ogret",
     title: "İklim için Öğret",
+    seoTitle: "İklim için Öğret: İki Dilli Web Sitesi",
     client: "İklim için Değişen ve Dönüştüren Öğretmenler",
     category: "Website · Education",
     year: "2026",
@@ -160,6 +167,7 @@ export const work: CaseStudy[] = [
     // material shots (no children), and it is silent.
     slug: "ankara-montessori-akademi",
     title: "Ankara Montessori Akademi",
+    seoTitle: "Montessori Akademi: Tanıtım Filmi Kurgusu",
     client: "Ankara Montessori Akademi Anaokulu · Ancyra Production yapımı",
     category: "Brand Film · Reels · Shorts",
     year: "2024",
@@ -197,6 +205,7 @@ export const work: CaseStudy[] = [
   {
     slug: "fixgo",
     title: "Fixgo",
+    seoTitle: "Fixgo: Mobil Öncelikli Landing Page",
     client: "Fixgo Teknik Servis & Kurye",
     category: "Landing · Conversion",
     year: "2026",
@@ -414,28 +423,29 @@ export const work: CaseStudy[] = [
   {
     slug: "ancyra",
     title: "Ancyra",
+    seoTitle: "Ancyra: Google Sites ile Web Sitesi",
+    seoDescription:
+      "Ancyra'nın 2018'den beri yayında olan web sitesini Google Sites ile tasarlayıp teslim ettim. Bir prodüksiyon şirketi için sade, kurumsal bir site.",
     client: "Ancyra OÜ",
     category: "Stüdyo sitesi · Google Sites",
     year: "2018",
     role: ["Tasarım", "İçerik kurulumu"],
     stack: ["Google Sites", "Özel alan adı"],
-    status: "Yayında · yenileme teklifi müşteride",
+    status: "Yayında",
     phase: "done",
     url: "https://www.ancyra.eu",
     summary:
-      "Ancyra'nın 2018'den beri yayında olan sitesini Google Sites ile tasarlayıp teslim ettim. Şimdi içerik ve arayüz yenilemesi için teklif masada.",
+      "Ancyra'nın 2018'den beri yayında olan sitesini Google Sites ile tasarlayıp teslim ettim.",
     intro:
-      "Ancyra, belgesel ve film üreten bir prodüksiyon şirketi. ancyra.eu sitesini 2018'de Google Sites ile tasarladım ve içeriğini birlikte kurduk. Site teslim ettiğim haliyle hâlâ kullanılıyor. Bugün için hem içerik hem arayüz yenilemesi önerdim. Firmanın güncel işlerinin bir listesi henüz yok, içerik için karşı taraftan doküman bekliyorum.",
+      "Ancyra, belgesel ve film üreten bir prodüksiyon şirketi. ancyra.eu sitesini 2018'de Google Sites ile tasarladım ve içeriğini birlikte kurduk. Site teslim ettiğim haliyle hâlâ kullanılıyor.",
     challenge:
       "Kod yazmadan, Google Sites'ın sınırları içinde bir prodüksiyon şirketine yakışan sade bir vitrin kurmak.",
     approach: [
       "Bulut görseli üzerinde logoyu öne çıkaran tam ekran bir açılış kurdum",
       "Belgeseli (Hermana) ve referansları (BluTV, Avrupa Müzik) ayrı sayfalarda topladım",
-      "Yenileme için içerik güncellemesi ve yeni bir arayüz önerdim",
     ],
     outcome: [
       "2018'den beri yayında, teslim edildiği haliyle kullanılıyor",
-      "Yenileme teklifi müşteride, içerik dokümanları bekleniyor",
     ],
     metrics: [],
     // Captured from the live www.ancyra.eu (Google Sites build, 2018).

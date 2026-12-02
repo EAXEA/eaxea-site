@@ -7,8 +7,8 @@ import PageHeader from "@/components/ui/PageHeader";
 // The count comes from the data so the description cannot go stale when a
 // case is added or unlisted.
 export const metadata: Metadata = pageMetadata(
-  "Web ve Video Projeleri",
-  `${listedWork.length} seçili proje: e-ticaret altyapısı, eğitim platformu, landing page, sosyal medya paketi ve tanıtım filmi. Web işleri tasarımdan koda tek elden, video işleri çekimden kurguya.`,
+  "Web Tasarım ve Video Projeleri",
+  `${listedWork.length} seçili proje: e-ticaret sitesi, eğitim sitesi, landing page, sosyal medya paketi ve tanıtım filmi. Web işleri tasarımdan koda, video işleri çekimden kurguya.`,
   "/work",
 );
 

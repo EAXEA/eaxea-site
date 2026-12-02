@@ -6,7 +6,11 @@ import Reveal from "@/components/motion/Reveal";
 import ContactForm from "@/components/sections/ContactForm";
 import PulseDot from "@/components/ui/PulseDot";
 
-export const metadata: Metadata = pageMetadata("İletişim", "Bir proje fikrin mi var? Konuşalım.", "/contact");
+export const metadata: Metadata = pageMetadata(
+  "Web Sitesi ve Video İçin İletişim",
+  `Web sitesi, tanıtım filmi ya da sosyal medya paketi mi düşünüyorsunuz? Projenizi kısaca yazın. ${site.responseTime}`,
+  "/contact",
+);
 
 export default function ContactPage() {
   return (

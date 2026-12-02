@@ -10,7 +10,11 @@ import ProcessSection from "@/components/sections/ProcessSection";
 import { Spark } from "@/components/ui/Logo";
 import { capabilities, principles, productionCredits } from "@/data/studio";
 
-export const metadata: Metadata = pageMetadata("Hakkımda", `Ben ${site.founder}. Web tarafında tasarlıyor, yapay zeka araçlarıyla kurup yayına alıyorum; video tarafında çekimi yönetiyor, kurgu ve animasyon yapıyorum. Nasıl çalıştığım, neler yaptığım ve sürecim.`, "/hakkimda");
+export const metadata: Metadata = pageMetadata(
+  `Hakkımda: ${site.founder}`,
+  `Ben ${site.founder}. Web sitelerini tasarlayıp yapay zeka araçlarıyla kuruyor, videoda çekimi yönetip kurgu yapıyorum. Nasıl çalıştığım ve sürecim.`,
+  "/hakkimda",
+);
 
 export default function HakkimdaPage() {
   return (

@@ -145,3 +145,19 @@ test('structured data covers the business, the founder and case breadcrumbs', { 
     assert.equal(crumbs.itemListElement.at(-1).item, new URL(path, site.url).href, `${path}: leaf url`);
   }
 });
+
+test('search titles and descriptions are unique and fit a result snippet', { skip: !base }, async () => {
+  const titles = new Set();
+  const descriptions = new Set();
+  for (const path of pages) {
+    const html = await (await fetch(new URL(path, base), { headers: { 'user-agent': 'Twitterbot' } })).text();
+    const title = decode(html.match(/<title>([^<]+)<\/title>/)?.[1]);
+    const description = decode(html.match(/<meta name="description" content="([^"]*)"/)?.[1]);
+    assert.ok(title.length > 0 && title.length <= 60, `${path}: title is ${title.length} characters`);
+    assert.ok(description.length >= 70 && description.length <= 160, `${path}: description is ${description.length} characters`);
+    titles.add(title);
+    descriptions.add(description);
+  }
+  assert.equal(titles.size, pages.length, 'duplicate title');
+  assert.equal(descriptions.size, pages.length, 'duplicate description');
+});
