@@ -143,12 +143,22 @@ html.lenis body {
   text-wrap: balance;
 }
 
+/* Section label. Sentence case, no tracking: a short ember tick in front
+   reads like an in-point on the edit timeline, the site's one recurring mark. */
 .eyebrow {
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  letter-spacing: 0.28em;
-  text-transform: uppercase;
-  color: var(--color-muted);
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--color-faint);
+}
+.eyebrow::before {
+  content: "";
+  width: 0.875rem;
+  height: 2px;
+  flex: none;
+  background: var(--color-ember);
 }
 
 .gradient-text {

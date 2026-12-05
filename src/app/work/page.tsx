@@ -16,7 +16,7 @@ export default function WorkPage() {
   return (
     <>
       <PageHeader
-        eyebrow="[ Seçili işler ]"
+        eyebrow="Seçili işler"
         title="İşler"
         intro="Marka siteleri, ürün arayüzleri, sosyal medya paketleri ve tanıtım filmleri. Kod da kurgu da aynı özenle: her biri kendi karakteri olan işler."
       />

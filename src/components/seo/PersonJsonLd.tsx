@@ -17,6 +17,7 @@ export default function PersonJsonLd() {
     jobTitle: site.role,
     url,
     email: site.email,
+    telephone: site.phone.e164,
     knowsAbout: [...capabilities],
     address: {
       "@type": "PostalAddress",
@@ -30,7 +31,7 @@ export default function PersonJsonLd() {
       url: site.url,
     },
     sameAs: site.socials
-      .filter((s) => s.href.startsWith("http"))
+      .filter((s) => s.href.startsWith("http") && !s.href.includes("wa.me"))
       .map((s) => s.href),
   };
 

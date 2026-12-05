@@ -16,7 +16,7 @@ export default function ContactPage() {
   return (
     <>
       <PageHeader
-        eyebrow="[ İletişim ]"
+        eyebrow="İletişim"
         title="Konuşalım"
         intro="Bir fikriniz, bir markanız ya da yarım kalmış bir projeniz mi var? Birkaç satır yazın, nasıl hayata geçireceğimizi birlikte düşünelim."
       />

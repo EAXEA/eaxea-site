@@ -156,7 +156,7 @@ export default async function CaseStudyPage({ params }: Params) {
       >
         <div className="md:col-span-5">
           <Reveal>
-            <p className="eyebrow mb-5">[ Problem ]</p>
+            <p className="eyebrow mb-5">Problem</p>
             <h2 className="display text-3xl uppercase">Zorluk</h2>
             <p className="mt-5 leading-relaxed text-muted">{study.challenge}</p>
           </Reveal>
@@ -164,7 +164,7 @@ export default async function CaseStudyPage({ params }: Params) {
 
         <div className="md:col-span-7 md:border-l md:border-line md:pl-16">
           <Reveal>
-            <p className="eyebrow mb-5">[ Çözüm ]</p>
+            <p className="eyebrow mb-5">Çözüm</p>
             <h2 className="display text-3xl uppercase">Yaklaşım</h2>
           </Reveal>
           <Reveal stagger className="mt-8 flex flex-col">
@@ -183,7 +183,7 @@ export default async function CaseStudyPage({ params }: Params) {
           </Reveal>
 
           <Reveal className="mt-12">
-            <p className="eyebrow mb-5">[ Sonuç ]</p>
+            <p className="eyebrow mb-5">Sonuç</p>
             <ul className="flex flex-col gap-3">
               {study.outcome.map((o) => (
                 <li key={o} className="flex items-start gap-3 text-fg/90">
@@ -199,7 +199,7 @@ export default async function CaseStudyPage({ params }: Params) {
 
           {service && (
             <Reveal className="mt-12 border-t border-line pt-6">
-              <p className="eyebrow mb-3">[ Hizmet ]</p>
+              <p className="eyebrow mb-3">Hizmet</p>
               <Link
                 href={`/hizmetler/${service.slug}`}
                 className="inline-flex min-h-11 items-center gap-2 text-fg transition-colors hover:text-ember"

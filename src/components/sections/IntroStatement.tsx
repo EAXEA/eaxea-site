@@ -41,7 +41,7 @@ export default function IntroStatement() {
 
   return (
     <section className="mx-auto max-w-[1400px] px-5 py-24 md:px-8 md:py-32">
-      <p className="eyebrow mb-8">[ Yaklaşım ]</p>
+      <p className="eyebrow mb-8">Yaklaşım</p>
       <div
         ref={ref}
         className="display max-w-5xl text-[clamp(1.7rem,4.2vw,3.4rem)] tracking-tight"

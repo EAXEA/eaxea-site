@@ -25,6 +25,7 @@ export default function JsonLd() {
       addressLocality: "Ankara",
       addressCountry: "TR",
     },
+    telephone: site.phone.e164,
     areaServed: "TR",
     knowsAbout: [
       "Web Design",
@@ -40,7 +41,7 @@ export default function JsonLd() {
       "AI-Assisted 3D Animation (Blender + Claude)",
     ],
     sameAs: site.socials
-      .filter((s) => s.href.startsWith("http"))
+      .filter((s) => s.href.startsWith("http") && !s.href.includes("wa.me"))
       .map((s) => s.href),
   };
 

@@ -1,14 +1,11 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { pageMetadata } from "@/lib/metadata";
 import { site } from "@/lib/site";
 import PageHeader from "@/components/ui/PageHeader";
 import PersonJsonLd from "@/components/seo/PersonJsonLd";
 import Reveal from "@/components/motion/Reveal";
-import AnimatedHeading from "@/components/motion/AnimatedHeading";
-import ServicesSection from "@/components/sections/ServicesSection";
-import ProcessSection from "@/components/sections/ProcessSection";
-import { Spark } from "@/components/ui/Logo";
-import { capabilities, principles, productionCredits } from "@/data/studio";
+import { capabilityGroups, principles, productionCredits } from "@/data/studio";
 
 export const metadata: Metadata = pageMetadata(
   `Hakkımda: ${site.founder}`,
@@ -16,119 +13,103 @@ export const metadata: Metadata = pageMetadata(
   "/hakkimda",
 );
 
+// One page, one voice: the bio says who and how, the sheet beside it lists
+// the tools, the credits prove the video side. Services and process live on
+// /hizmetler and the home page, so they are not repeated here.
 export default function HakkimdaPage() {
   return (
     <>
       <PersonJsonLd />
-      <PageHeader
-        eyebrow="[ Hakkımda ]"
-        title="Nasıl çalışıyorum"
-        intro={site.description}
-      />
+      <PageHeader eyebrow="Hakkımda" title="Nasıl çalışıyorum" />
 
-      {/* Manifesto + visual */}
-      <section className="mx-auto grid max-w-[1400px] gap-12 px-5 pb-24 md:grid-cols-12 md:px-8 md:pb-32">
+      <section className="mx-auto grid max-w-[1400px] gap-14 px-5 pb-24 md:grid-cols-12 md:gap-10 md:px-8 md:pb-32">
         <Reveal className="md:col-span-7">
-          <p className="text-2xl leading-snug text-fg/90 md:text-3xl">
-            Ben {site.founder}. Tasarım, kod ve kurgunun kesiştiği yerde
-            çalışıyorum.{" "}
-            <span className="text-muted">
-              {site.name} tek kişilik bağımsız bir stüdyo. Web işi eşe dosta,
-              çevremdeki küçük işletmelere site kurmakla başladı. Tasarımı
-              ben yapıyorum, kodu Claude ve ChatGPT ile birlikte yazıp yayına
-              alıyorum, teslimi ben yapıyorum. Video işinde
-              kurgu masası bende; çekim gereken işte birlikte çalıştığım
-              ekibi kurar, çekimi yönetirim. Kod tarafında iş büyürse
-              projeye uygun bir ekip kurarım. Muhatabınız baştan sona ben olurum.
-            </span>
+          <p className="max-w-[34ch] text-2xl leading-snug text-fg md:text-[1.75rem]">
+            Ben {site.founder}. Tasarım, kod ve kurgunun kesiştiği yerde çalışıyorum.
           </p>
-
-          <div className="mt-12 flex flex-wrap gap-2">
-            {capabilities.map((c) => (
-              <span
-                key={c}
-                className="rounded-full border border-line px-4 py-2 text-sm text-muted transition-colors hover:border-ember hover:text-fg"
-              >
-                {c}
-              </span>
-            ))}
+          <div className="mt-8 flex max-w-[60ch] flex-col gap-5 text-lg leading-[1.7] text-fg/75">
+            <p>
+              {site.name} tek kişilik bağımsız bir stüdyo. Web işi eşe dosta,
+              çevremdeki küçük işletmelere site kurmakla başladı. Tasarımı ben
+              yapıyorum, kodu Claude ve ChatGPT ile birlikte yazıp yayına
+              alıyorum, teslimi ben yapıyorum.
+            </p>
+            <p>
+              Video işinde kurgu masası bende; çekim gereken işte birlikte
+              çalıştığım ekibi kurar, çekimi yönetirim. Kod tarafında iş büyürse
+              projeye uygun bir ekip kurarım. Muhatabınız baştan sona ben olurum.
+            </p>
           </div>
         </Reveal>
 
-        <Reveal className="md:col-span-5" delay={0.1}>
-          <div className="glow-ring relative grid aspect-square place-items-center overflow-hidden rounded-3xl bg-surface">
-            <div className="absolute inset-0 opacity-30">
-              <div className="spark absolute -right-1/4 -top-1/4 size-2/3 rounded-full blur-3xl" />
+        <Reveal className="md:col-span-5 md:col-start-8" delay={0.1}>
+          <dl className="border-t border-line-strong text-sm">
+            <div className="grid grid-cols-[6.5rem_1fr] gap-4 border-b border-line py-4">
+              <dt className="text-faint">Konum</dt>
+              <dd className="text-fg/90">{site.location.replace(" · ", ", ")}</dd>
             </div>
-            <Spark className="size-24 opacity-90" />
-            <span className="absolute bottom-6 left-6 font-mono text-xs uppercase tracking-widest text-muted">
-              {site.location}
-            </span>
-          </div>
+            <div className="grid grid-cols-[6.5rem_1fr] gap-4 border-b border-line py-4">
+              <dt className="text-faint">Telefon</dt>
+              <dd className="flex flex-wrap gap-x-5 gap-y-1 text-fg/90">
+                <a href={`tel:${site.phone.e164}`} className="underline decoration-line-strong underline-offset-4 transition-colors hover:text-ember hover:decoration-ember">
+                  {site.phone.display}
+                </a>
+                <a href={`https://wa.me/${site.phone.e164.slice(1)}`} target="_blank" rel="noopener noreferrer" className="underline decoration-line-strong underline-offset-4 transition-colors hover:text-ember hover:decoration-ember">
+                  WhatsApp<span className="sr-only"> (yeni sekmede açılır)</span>
+                </a>
+              </dd>
+            </div>
+            {capabilityGroups.map((g) => (
+              <div key={g.label} className="grid grid-cols-[6.5rem_1fr] gap-4 border-b border-line py-4">
+                <dt className="text-faint">{g.label}</dt>
+                <dd className="leading-relaxed text-fg/90">{g.items.join(", ")}</dd>
+              </div>
+            ))}
+          </dl>
         </Reveal>
       </section>
 
-      {/* Principles */}
       <section className="border-y border-line bg-bg-2">
-        <div className="mx-auto max-w-[1400px] px-5 py-24 md:px-8 md:py-32">
-          <div className="mb-14">
-            <p className="eyebrow mb-7">[ İlkeler ]</p>
-            <AnimatedHeading
-              as="h2"
-              text="Nasıl çalışırım"
-              className="text-[clamp(2.2rem,6vw,4.5rem)] uppercase"
-            />
-          </div>
-          <Reveal stagger className="grid gap-10 sm:grid-cols-2 lg:grid-cols-4 lg:gap-8">
-            {principles.map((p, i) => (
-              <div key={i} data-reveal-item className="flex flex-col gap-4">
-                <span className="font-mono text-sm text-ember">
-                  0{i + 1}
-                </span>
-                <h3 className="display text-2xl uppercase">{p.t}</h3>
-                <p className="text-sm leading-relaxed text-muted">{p.d}</p>
+        <div className="mx-auto grid max-w-[1400px] gap-12 px-5 py-20 md:grid-cols-12 md:gap-10 md:px-8 md:py-28">
+          <h2 className="display text-[clamp(2rem,4.5vw,3.25rem)] uppercase md:col-span-4">İlkeler</h2>
+          <dl className="grid gap-x-10 gap-y-10 sm:grid-cols-2 md:col-span-8">
+            {principles.map((p) => (
+              <div key={p.t}>
+                <dt className="text-lg font-semibold text-fg">{p.t}</dt>
+                <dd className="mt-2 max-w-[44ch] leading-relaxed text-muted">{p.d}</dd>
               </div>
             ))}
-          </Reveal>
+          </dl>
         </div>
       </section>
 
-      {/* Production credits: supporting background, not a service offer */}
       <section
         id="ekran-gecmisi"
-        className="mx-auto max-w-[1400px] scroll-mt-24 px-5 py-24 md:px-8 md:py-32"
+        className="mx-auto max-w-[1400px] scroll-mt-24 px-5 py-20 md:px-8 md:py-28"
       >
-        <div className="mb-14 flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
-          <div>
-            <p className="eyebrow mb-7">[ Kamera arkası ]</p>
-            <AnimatedHeading
-              as="h2"
-              text="Ekran geçmişi"
-              className="text-[clamp(2.2rem,6vw,4.5rem)] uppercase"
-            />
-          </div>
-          <p className="max-w-sm text-muted">
+        <div className="mb-12 grid gap-6 md:grid-cols-12 md:items-end md:gap-10">
+          <h2 className="display text-[clamp(2rem,4.5vw,3.25rem)] uppercase md:col-span-6">Ekran geçmişi</h2>
+          <p className="max-w-[48ch] text-muted md:col-span-5 md:col-start-8">
             {"Kurgu masası işin yarısı. Sosyal medya paketinden HBO Max yapımına, belgeselden teknik animasyona seçili prodüksiyon işleri."}
           </p>
         </div>
 
-        <Reveal stagger className="flex flex-col">
+        <ol className="flex flex-col border-t border-line-strong">
           {productionCredits.map((c) => (
-            <div
+            <li
               key={c.title}
-              data-reveal-item
-              className="grid gap-2 border-t border-line py-6 md:grid-cols-12 md:items-baseline md:gap-8"
+              className="grid gap-x-8 gap-y-2 border-b border-line py-6 md:grid-cols-12 md:items-baseline"
             >
-              <span className="font-mono text-xs text-faint md:col-span-1">
+              <span className="font-mono text-sm tabular-nums text-ember md:col-span-1">
                 {c.year}
               </span>
-              <h3 lang={c.titleLang} className="display text-xl uppercase md:col-span-3 md:text-2xl">
-                {c.title}
-              </h3>
-              <span className="font-mono text-[0.65rem] uppercase tracking-widest text-ember md:col-span-3">
-                {c.tag}
-              </span>
-              <p className="text-sm leading-relaxed text-muted md:col-span-4">
+              <div className="md:col-span-4">
+                <h3 lang={c.titleLang} className="text-lg font-semibold text-fg md:text-xl">
+                  {c.title}
+                </h3>
+                <p className="mt-1 text-sm text-faint">{c.tag}</p>
+              </div>
+              <p className="max-w-[60ch] leading-relaxed text-muted md:col-span-6">
                 {c.note}
               </p>
               <span className="md:col-span-1 md:text-right">
@@ -137,20 +118,24 @@ export default function HakkimdaPage() {
                     href={c.href}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1 text-sm text-muted transition-colors hover:text-fg"
+                    className="inline-flex min-h-11 items-center text-sm text-fg/80 underline decoration-line-strong underline-offset-4 transition-colors hover:text-ember hover:decoration-ember"
                   >
-                    İzle <span aria-hidden>↗</span>
+                    İzle<span className="sr-only"> ({c.title}, yeni sekmede açılır)</span>
                   </a>
                 )}
               </span>
-            </div>
+            </li>
           ))}
-          <div className="border-t border-line" />
-        </Reveal>
-      </section>
+        </ol>
 
-      <ServicesSection />
-      <ProcessSection />
+        <p className="mt-14 max-w-[52ch] text-lg leading-relaxed text-fg/80">
+          Ne yaptığımı ve bir işin nasıl ilerlediğini hizmet sayfalarında
+          anlatıyorum.{" "}
+          <Link href="/hizmetler" className="text-fg underline decoration-ember underline-offset-4 transition-colors hover:text-ember">
+            Hizmetlere bakın
+          </Link>
+        </p>
+      </section>
     </>
   );
 }

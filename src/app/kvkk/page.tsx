@@ -21,7 +21,7 @@ export default function KvkkPage() {
   return (
     <>
       <PageHeader
-        eyebrow="[ KVKK ]"
+        eyebrow="KVKK"
         title="Aydınlatma metni"
         intro="Bu sayfa, benimle iletişime geçtiğinizde kişisel verilerinizin nasıl işlendiğini anlatır. 6698 sayılı Kişisel Verilerin Korunması Kanunu kapsamında veri sorumlusu olarak sizi bilgilendirmekle yükümlüyüm."
       />

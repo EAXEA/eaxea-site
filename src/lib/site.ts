@@ -31,11 +31,15 @@ export const site = {
   locale: "tr_TR",
   // Google Workspace alias; info@maiamari.art ortak kutusuna düşer (18.09.2026).
   email: "cihan@maiamari.art",
+  // Owner-provided 05.12.2026, published on contact, footer and /hakkimda.
+  phone: { display: "+90 507 669 0555", e164: "+905076690555" },
   location: "Ankara · Remote",
   availability: "Yeni proje alımı açık",
   // Client-facing response-time promise — adjust to your real cadence.
   responseTime: "Mesajlara genelde 48 saat içinde dönüş yaparım.",
   socials: [
+    { label: "Telefon", handle: "+90 507 669 0555", href: "tel:+905076690555" },
+    { label: "WhatsApp", handle: "Mesaj yazın", href: "https://wa.me/905076690555" },
     // EAXEA is the founder's GitHub username, not the public brand.
     { label: "GitHub", handle: "EAXEA", href: "https://github.com/EAXEA" },
     {

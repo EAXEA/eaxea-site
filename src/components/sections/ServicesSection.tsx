@@ -11,7 +11,7 @@ export default function ServicesSection() {
     >
       <div className="mb-14 flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
         <div>
-          <p className="eyebrow mb-7">[ Hizmetler ]</p>
+          <p className="eyebrow mb-7">Hizmetler</p>
           <AnimatedHeading
             as="h2"
             text="Dört şey, çok iyi."

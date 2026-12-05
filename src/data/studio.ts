@@ -1,21 +1,23 @@
 /** Studio page content. */
 
-export const capabilities = [
-  "Art Direction",
-  "Video Prodüksiyon",
-  "Next.js / TypeScript",
-  "Çekim Yönetimi",
-  "Design Systems",
-  "Kurgu & Montaj",
-  "Motion / GSAP",
-  "Sosyal Medya Paketi",
-  "WebGL / R3F",
-  "Belgesel Kurgusu",
-  "Performans & SEO",
-  "3D Animasyon / Blender + Claude",
-  "Erişilebilirlik",
-  "Yapay Zeka Destekli Üretim",
+/** What I work with, grouped the way a client asks about it. The flat list
+ *  below feeds the Person JSON-LD. */
+export const capabilityGroups: { label: string; items: string[] }[] = [
+  {
+    label: "Web",
+    items: ["Art Direction", "Design Systems", "Next.js / TypeScript", "Motion / GSAP", "WebGL / R3F", "Performans & SEO", "Erişilebilirlik"],
+  },
+  {
+    label: "Video",
+    items: ["Video Prodüksiyon", "Çekim Yönetimi", "Kurgu & Montaj", "Belgesel Kurgusu", "Sosyal Medya Paketi"],
+  },
+  {
+    label: "Yapay zeka",
+    items: ["3D Animasyon / Blender + Claude", "Yapay Zeka Destekli Üretim"],
+  },
 ];
+
+export const capabilities = capabilityGroups.flatMap((g) => g.items);
 
 export type Credit = {
   title: string;
