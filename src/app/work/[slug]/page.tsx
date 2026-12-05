@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { work, getCaseStudy, adjacentWork, categoryLang } from "@/data/work";
 import { pageMetadata } from "@/lib/metadata";
+import { getServicePage } from "@/data/servicePages";
 import Reveal from "@/components/motion/Reveal";
 import AnimatedHeading from "@/components/motion/AnimatedHeading";
 import Button from "@/components/ui/Button";
@@ -38,6 +39,7 @@ export default async function CaseStudyPage({ params }: Params) {
   const study = getCaseStudy(slug);
   if (!study) notFound();
   const { next } = adjacentWork(slug);
+  const service = study.service ? getServicePage(study.service) : undefined;
 
   return (
     <article style={{ ["--accent" as string]: study.accent }}>
@@ -194,6 +196,18 @@ export default async function CaseStudyPage({ params }: Params) {
               ))}
             </ul>
           </Reveal>
+
+          {service && (
+            <Reveal className="mt-12 border-t border-line pt-6">
+              <p className="eyebrow mb-3">[ Hizmet ]</p>
+              <Link
+                href={`/hizmetler/${service.slug}`}
+                className="inline-flex min-h-11 items-center gap-2 text-fg transition-colors hover:text-ember"
+              >
+                Bu iş bir {service.name.toLocaleLowerCase("tr")} örneği. Hizmeti okuyun <span aria-hidden>→</span>
+              </Link>
+            </Reveal>
+          )}
         </div>
       </section>
 

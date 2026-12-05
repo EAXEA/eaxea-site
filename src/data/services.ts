@@ -8,6 +8,8 @@ export type Service = {
   accent: string;
   /** live work that backs the claim — label + internal href */
   proof: { label: string; href: string };
+  /** the service page that explains this offer in full */
+  page: { label: string; href: string };
 };
 
 export const services: Service[] = [
@@ -26,6 +28,7 @@ export const services: Service[] = [
     ],
     accent: "var(--color-ember)",
     proof: { label: "Canlı örnek: Maiamari Studio", href: "/work/maiamari-studio" },
+    page: { label: "Web tasarım hizmetini okuyun", href: "/hizmetler/web-tasarim" },
   },
   {
     id: "video-film",
@@ -43,6 +46,7 @@ export const services: Service[] = [
     ],
     accent: "var(--color-ember-3)",
     proof: { label: "Son iş: Çankaya Yıldızlar", href: "/work/cankaya-yildizlar" },
+    page: { label: "Video hizmetlerini okuyun", href: "/hizmetler" },
   },
   {
     id: "full-stack",
@@ -60,6 +64,7 @@ export const services: Service[] = [
     ],
     accent: "var(--color-norse)",
     proof: { label: "Canlı örnek: Fixgo", href: "/work/fixgo" },
+    page: { label: "Web geliştirme hizmetini okuyun", href: "/hizmetler/web-tasarim" },
   },
   {
     id: "hizli-mvp",
@@ -76,5 +81,6 @@ export const services: Service[] = [
     ],
     accent: "var(--color-norse-3)",
     proof: { label: "Ürün çalışması: Bass Assistant", href: "/work/bass-assistant" },
+    page: { label: "Web geliştirme hizmetini okuyun", href: "/hizmetler/web-tasarim" },
   },
 ];

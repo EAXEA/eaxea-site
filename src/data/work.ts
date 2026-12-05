@@ -34,6 +34,9 @@ export type CaseStudy = {
   /** hex used to theme the card + scene accent */
   accent: string;
   featured?: boolean;
+  /** slug of the /hizmetler page this case is an example of; must match
+   *  that page's examples list */
+  service?: "web-tasarim" | "sosyal-medya-video" | "video-kurgu";
   /** true when a real showcase video/poster exists at /showcase/{slug}.*;
    *  when false the cards fall back to a branded GradientCover. */
   media?: boolean;
@@ -47,6 +50,7 @@ export type CaseStudy = {
 export const work: CaseStudy[] = [
   {
     slug: "maiamari-studio",
+    service: "web-tasarim",
     title: "Maiamari Studio",
     titleLang: "en",
     seoTitle: "Maiamari: E-ticaret Sitesi",
@@ -92,6 +96,7 @@ export const work: CaseStudy[] = [
     // hands-only shots and carries no audio (the reels' music is licensed for
     // Instagram/Facebook only). Keep both rules if the media is ever redone.
     slug: "cankaya-yildizlar",
+    service: "sosyal-medya-video",
     title: "Çankaya Yıldızlar",
     seoTitle: "Çankaya Yıldızlar: Sosyal Medya Paketi",
     client: "Özel Çankaya Yıldızlar Çocuk Etkinlik ve Oyun Evi",
@@ -133,6 +138,7 @@ export const work: CaseStudy[] = [
   },
   {
     slug: "iklim-icin-ogret",
+    service: "web-tasarim",
     title: "İklim için Öğret",
     seoTitle: "İklim için Öğret: İki Dilli Web Sitesi",
     client: "İklim için Değişen ve Dönüştüren Öğretmenler",
@@ -169,6 +175,7 @@ export const work: CaseStudy[] = [
     // Same rule as cankaya-yildizlar: the card clip uses only classroom and
     // material shots (no children), and it is silent.
     slug: "ankara-montessori-akademi",
+    service: "video-kurgu",
     title: "Ankara Montessori Akademi",
     seoTitle: "Montessori Akademi: Tanıtım Filmi Kurgusu",
     client: "Ankara Montessori Akademi Anaokulu · Ancyra Production yapımı",
@@ -207,6 +214,7 @@ export const work: CaseStudy[] = [
   },
   {
     slug: "fixgo",
+    service: "web-tasarim",
     title: "Fixgo",
     titleLang: "en",
     seoTitle: "Fixgo: Mobil Öncelikli Landing Page",
@@ -250,6 +258,7 @@ export const work: CaseStudy[] = [
   },
   {
     slug: "ayneninen",
+    service: "sosyal-medya-video",
     title: "aynen.",
     client: "Kendi içerik markam · @ayneninen",
     category: "Data Brand · Content Engine",

@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { work, getCaseStudy, adjacentWork } from '../../src/data/work.ts';
 import { services } from '../../src/data/services.ts';
+import { servicePages, getServicePage } from '../../src/data/servicePages.ts';
 import { site } from '../../src/lib/site.ts';
 
 test('portfolio routes are unique and all declared showcase assets exist', () => {
@@ -41,6 +42,23 @@ test('every service proof resolves to an existing page or case', () => {
   for (const service of services) {
     const path = service.proof.href.split('#')[0];
     assert.ok(path === '/hakkimda' || getCaseStudy(path.replace('/work/', '')), service.id);
+    const page = service.page.href;
+    assert.ok(page === '/hizmetler' || getServicePage(page.replace('/hizmetler/', '')), `${service.id}: ${page}`);
+  }
+});
+
+test('case pages and service pages point at each other consistently', () => {
+  for (const page of servicePages) {
+    for (const example of page.examples.filter(e => e.href.startsWith('/work/'))) {
+      const study = getCaseStudy(example.href.replace('/work/', ''));
+      assert.ok(study, `${page.slug}: ${example.href}`);
+      assert.equal(study.service, page.slug, `${study.slug} is listed on ${page.slug} but links elsewhere`);
+    }
+  }
+  for (const study of work.filter(w => w.service)) {
+    const page = getServicePage(study.service);
+    assert.ok(page, `${study.slug}: unknown service ${study.service}`);
+    assert.ok(page.examples.some(e => e.href === `/work/${study.slug}`), `${study.slug} links to ${page.slug} but is not listed there`);
   }
 });
 

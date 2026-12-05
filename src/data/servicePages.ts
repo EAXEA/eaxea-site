@@ -82,6 +82,22 @@ export const servicePages: ServicePage[] = [
         q: "Ankara dışından çalışabilir miyiz?",
         a: "Evet. Web işinin tamamını uzaktan yürütebiliriz.",
       },
+      {
+        q: "Ödeme alan bir site kurabilir misiniz?",
+        a: "Evet. Maiamari için sepet, iyzico ile kartla ödeme, sipariş e-postaları ve yönetim paneli olan bir mağaza kurdum. Veritabanı yedeği her gün geri yükleme testinden geçiyor.",
+      },
+      {
+        q: "İki dilli site yapıyor musunuz?",
+        a: "Evet. İklim için Öğret sitesini Türkçe ve İngilizce, açık ve koyu modla kurdum. İkinci dilin metnini ben hazırlarım, siz onaylarsınız.",
+      },
+      {
+        q: "Sitenin hızlı açıldığını nasıl anlarım?",
+        a: "Yayından sonra canlı sitede ölçerim. Fixgo ilk ziyarette, masaüstü ölçümde 0,9 saniyenin altında açılıyor. Ölçümü en iyi denemeden değil, ilk ziyaretten alırım.",
+      },
+      {
+        q: "Alan adı ve barındırma kimin adına olur?",
+        a: "Projeye göre değişir. Hangi hesabın kimde olacağını iş başlamadan konuşuruz.",
+      },
     ],
     examples: [
       { label: "Maiamari", href: "/work/maiamari-studio" },
@@ -151,6 +167,22 @@ export const servicePages: ServicePage[] = [
         q: "Çekimde müşterilerimiz ya da çocuklar varsa?",
         a: "Kimin görünebileceğini çekimden önce belirleriz. Görünmemesi gereken kişilerin olduğu planları kurguya almam.",
       },
+      {
+        q: "Çekim günü nasıl geçer?",
+        a: "Önceden yazdığımız video listesine göre ilerleriz. Çankaya Yıldızlar'da dersleri kamera ve telefonla iki açıdan kaydettik. İki çekim gününden 472 klip çıktı.",
+      },
+      {
+        q: "Ekrandaki bilgileri kim kontrol ediyor?",
+        a: "Tarih, saat ve yaş gibi bilgileri yalnız sizin onayladığınız metinden alırım. Teslimden önce yazıları sizinle bir kez daha karşılaştırırım.",
+      },
+      {
+        q: "Teslimde neler var?",
+        a: "Paylaşıma hazır video dosyaları. Çankaya Yıldızlar paketinde 15 video, bir kapanış kartı ve kullanım kılavuzu vardı.",
+      },
+      {
+        q: "Hangi ekipmanla çekiyorsunuz?",
+        a: "Ekipmanı çekimin ihtiyacına göre belirleriz. Çankaya Yıldızlar Canon EOS R6 ve iPhone ile çekildi.",
+      },
     ],
     examples: [
       { label: "Çankaya Yıldızlar", href: "/work/cankaya-yildizlar" },
@@ -219,6 +251,18 @@ export const servicePages: ServicePage[] = [
       {
         q: "Fiyatı ne belirliyor?",
         a: "Ham görüntünün süresi, istenen video sayısı ve hareketli grafik ihtiyacı. Görüntülere baktıktan sonra teklif hazırlarım.",
+      },
+      {
+        q: "Tek çekimden kaç format çıkar?",
+        a: "Arşive göre değişir. Ankara Montessori Akademi işinde aynı çekimden tanıtım filmi, Instagram Reels ve YouTube Shorts sürümlerini ayrı ayrı kurguladım.",
+      },
+      {
+        q: "Görünmemesi gereken kişiler varsa?",
+        a: "Taramada bu planları ayırır, kurguya almam. Çocukların olduğu işlerde yüzlerin görünüp görünmeyeceğini baştan kararlaştırırız.",
+      },
+      {
+        q: "Görüntüleri nasıl göndereyim?",
+        a: "Ham dosyaları sıkıştırmadan, bulut klasörü ya da harici diskle gönderin. WhatsApp görüntünün kalitesini düşürür.",
       },
       {
         q: "Çekim de gerekirse?",

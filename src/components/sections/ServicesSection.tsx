@@ -65,13 +65,21 @@ export default function ServicesSection() {
               ))}
             </ul>
 
-            <Link
-              href={s.proof.href}
-              className="inline-flex items-center gap-2 text-sm text-muted transition-colors hover:text-fg"
-              style={{ color: s.accent }}
-            >
-              {s.proof.label} <span aria-hidden>→</span>
-            </Link>
+            <div className="flex flex-col gap-1">
+              <Link
+                href={s.page.href}
+                className="inline-flex min-h-11 items-center gap-2 text-sm text-fg transition-colors hover:text-ember"
+              >
+                {s.page.label} <span aria-hidden>→</span>
+              </Link>
+              <Link
+                href={s.proof.href}
+                className="inline-flex min-h-11 items-center gap-2 text-sm text-muted transition-colors hover:text-fg"
+                style={{ color: s.accent }}
+              >
+                {s.proof.label} <span aria-hidden>→</span>
+              </Link>
+            </div>
           </article>
         ))}
       </Reveal>
