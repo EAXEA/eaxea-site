@@ -75,15 +75,17 @@ export const work: CaseStudy[] = [
       "Sepet, iyzico checkout, sipariş e-postaları ve admin paneliyle tam e-ticaret katmanını ekledim",
       "RLS, bcrypt ve OWASP denetimleriyle güvenliği baştan kurdum",
       "Bekleyen siparişi iyzico'ya sorup uzlaştıran panel düğmesi ve her gün geri yükleme testinden geçen veritabanı yedeği ekledim",
+      "Hazır eklenti kullanmadan, kendi sözlüğü ve tek bir TR-EN adres tablosuyla siteye İngilizce sürüm ekledim. Ürün, eser ve atölye metinleri çevrildi, iki dil arama motorlarına ayrı ayrı tanıtılıyor",
     ],
     outcome: [
       "Atölyenin premium algısını yansıtan tutarlı bir marka dili",
       "Aracısız satış yapan, kendi yönetim paneline sahip bir mağaza",
+      "Yurt dışından gelen ziyaretçiye de hitap eden Türkçe ve İngilizce iki dilli site",
       "Paylaşıldığında öne çıkan otomatik OG görselleri",
     ],
     metrics: [
       { label: "İlk katalogda eser", value: "56" },
-      { label: "Sürüm", value: "v2.2" },
+      { label: "Sürüm", value: "v2.4" },
       { label: "Görsel boyutu (kaynağa göre)", value: "↓84%" },
     ],
     accent: "#FD755B",
