@@ -154,20 +154,30 @@ export const work: CaseStudy[] = [
     summary:
       "İklim için değişen öğretmenler için bir mesleki gelişim programının iki dilli web sitesi.",
     intro:
-      "İklim için Değişen ve Dönüştüren Öğretmenler programı; öğretmenleri iklim okuryazarlığı etrafında bir araya getiren bir mesleki gelişim girişimi. Programın dijital evi olacak bir site gerekiyordu.",
+      "İklim için Değişen ve Dönüştüren Öğretmenler, ODTÜ Eğitim Fakültesi Matematik ve Fen Bilimleri Eğitimi Bölümü'nde yürütülen ve BAP Tez-D kapsamında desteklenen bir doktora tez çalışması. Ankara'da görev yapan ortaokul öğretmenleriyle birlikte tasarlanan bir hizmet içi mesleki gelişim programı. Programın tanıtımı, ekibi ve çıktıları için kendi alan adında bir dijital ev gerekiyordu.",
     challenge:
-      "Program bilgisini, çıktıları, ekibi ve program kimliğini tek bir net yapıda toplamak; geniş bir kitleye iki dilde erişilebilir tutmak.",
+      "Akademik bir projeyi hem öğretmenlerin hem de araştırma çevresinin rahatça okuyacağı tek bir sayfaya sığdırmak. Etik kurul onayı ve Millî Eğitim Bakanlığı uygulama izni gibi resmi bilgiler görünür olmalıydı. Program sürerken yeni çıktılar ve fotoğraflar eklenecekti, sayfa buna şimdiden yer açmalıydı. Bütün içerik Türkçe ve İngilizce sunulacaktı.",
     approach: [
-      "Program bilgisini, çıktıları ve ekibi tek sayfada açık bir bilgi mimarisiyle topladım",
-      "Sayfayı Türkçe ve İngilizce kurdum, açık ve koyu mod ekledim",
-      "Fotoğraf ve video galerisini, öğretmen el kitabı PDF'ini sayfaya bağladım",
+      "Sayfayı sekiz bölüme ayırdım: giriş, proje hakkında, amaç, program akışı, çıktılar, ekip, galeri ve iletişim",
+      "Etik kurul onayı ve Bakanlık uygulama izninin numarası ilk ekranda, girişin hemen altında yer alıyor",
+      "Çıktılar bölümünde öğretmen el kitapçığının önizleme PDF'i indirilebiliyor. Henüz hazır olmayan el kitabı, sınıf içi uygulama örnekleri ve araştırma raporları için yer şimdiden ayrıldı",
+      "Ekip bölümünde yürütücüyü, araştırmacıyı ve konuk eğitmenleri kısa özgeçmişleriyle tanıttım",
+      "Sayfayı Türkçe ve İngilizce kurdum, açık ve koyu mod ekledim. Üst menü iki dilde ve iki temada aynı yerde duruyor",
+      "Galeriyi tam ekran açılan 22 fotoğraflık bir slayta çevirdim. Ayrı bir görüntüleme kütüphanesini kaldırıp galeriyi tek kütüphaneyle çalıştırdım",
+      "Yazı tipi geç yüklendiğinde sayfanın kaymasını engelledim",
+      "Kodlamada yapay zeka araçlarından (Claude, ChatGPT) yararlandım",
     ],
     outcome: [
       "Programın kendi alan adındaki tek dijital merkezi",
-      "Erişilebilir, mobil uyumlu ve iki dilli deneyim",
-      "Sunucu gerektirmeyen, bakımı kolay statik yapı",
+      "İlk sürümden iki dilli tam sürüme bir ayda geçildi (Mayıs-Haziran 2026)",
+      "Yayından sonra da kurumun istekleri doğrultusunda güncelleniyor",
+      "Erişilebilir, mobil uyumlu ve sunucu gerektirmeyen, bakımı kolay statik yapı",
     ],
-    metrics: [],
+    metrics: [
+      { label: "Dil (TR, EN)", value: "2" },
+      { label: "Bölüm", value: "8" },
+      { label: "Galerideki fotoğraf", value: "22" },
+    ],
     accent: "#54A8C6",
     featured: true,
     media: true,
@@ -454,17 +464,29 @@ export const work: CaseStudy[] = [
     summary:
       "Ancyra'nın 2018'den beri yayında olan sitesini Google Sites ile tasarlayıp teslim ettim.",
     intro:
-      "Ancyra, belgesel ve film üreten bir prodüksiyon şirketi. ancyra.eu sitesini 2018'de Google Sites ile tasarladım ve içeriğini birlikte kurduk. Site teslim ettiğim haliyle hâlâ kullanılıyor.",
+      "Ancyra OÜ, 2018'de Estonya'da kurulmuş bir film yapım şirketi. Fikirden senaryoya, çekimden kurguya ve animasyona kadar yapımı kendi bünyesinde yürütüyor. ancyra.eu sitesini 2018'de Google Sites ile tasarladım ve içeriğini birlikte kurduk. Site teslim ettiğim haliyle hâlâ kullanılıyor.",
     challenge:
-      "Kod yazmadan, Google Sites'ın sınırları içinde bir prodüksiyon şirketine yakışan sade bir vitrin kurmak.",
+      "Kod yazmadan, Google Sites'ın sınırları içinde bir prodüksiyon şirketine yakışan sade bir vitrin kurmak. Site İngilizce, uluslararası bir kitleye hitap ediyor. Şirketi, yapımcıyı ve ilk büyük yapımı birkaç sayfada anlatmak gerekiyordu.",
     approach: [
+      "Siteyi beş sayfaya böldüm: ana sayfa, şirket ve yapımcı profili, yapımlar, referanslar ve iletişim",
       "Bulut görseli üzerinde logoyu öne çıkaran tam ekran bir açılış kurdum",
-      "Belgeseli (Hermana) ve referansları (BluTV, Avrupa Müzik) ayrı sayfalarda topladım",
+      "Şirket sayfasında hizmetleri ve yapımcının profilini birlikte anlattım",
+      "Yapımlar sayfasında uluslararası festivallerde gösterilen Hermana belgeselini öne çıkardım",
+      "Referansları (BluTV, Avrupa Müzik) ayrı bir sayfada topladım",
     ],
     outcome: [
       "2018'den beri yayında, teslim edildiği haliyle kullanılıyor",
+      "Bir film şirketinin İngilizce, beş sayfalık kurumsal vitrini",
+      "Ancyra'yla iş birliği sitede kalmadı. 2018'den beri proje bazında kurgu ve post-prodüksiyon tarafında da çalışıyorum",
+      "2021: European Union in Türkiye için Suriyeli çocukların eğitimi temalı kurumsal videoda kurgu ve Türkçe, İngilizce, Arapça altyazı",
+      "2022: BluTV'de yayımlanan Oyun belgesel dizisinde kamera ve post-prodüksiyon desteği",
+      "2024: Ankara Montessori Akademi için tanıtım filmi ve dikey video kurgusu",
     ],
-    metrics: [],
+    metrics: [
+      { label: "Sayfa", value: "5" },
+      { label: "Dil", value: "EN" },
+      { label: "Yayına çıktığı yıl", value: "2018" },
+    ],
     // Captured from the live www.ancyra.eu (Google Sites build, 2018).
     media: true,
     mediaWide: true,
