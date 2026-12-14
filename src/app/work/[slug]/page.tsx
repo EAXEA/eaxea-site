@@ -202,9 +202,12 @@ export default async function CaseStudyPage({ params }: Params) {
               <p className="eyebrow mb-3">Hizmet</p>
               <Link
                 href={`/hizmetler/${service.slug}`}
-                className="inline-flex min-h-11 items-center gap-2 text-fg transition-colors hover:text-ember"
+                // Inline, not flex: the sentence wraps on phones and a flex
+                // arrow would be stranded at the right edge. The no-break
+                // space keeps the arrow on the last word's line.
+                className="inline-block min-h-11 py-2.5 text-fg transition-colors hover:text-ember"
               >
-                Bu iş bir {service.name.toLocaleLowerCase("tr")} örneği. Hizmeti okuyun <span aria-hidden>→</span>
+                Bu iş bir {service.name.toLocaleLowerCase("tr")} örneği. Hizmeti okuyun{" "}<span aria-hidden>→</span>
               </Link>
             </Reveal>
           )}
